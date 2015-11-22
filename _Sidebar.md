@@ -1,1 +1,0 @@
-![Tangram](tangram-logo.png)

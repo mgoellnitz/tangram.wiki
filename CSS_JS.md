@@ -29,7 +29,7 @@ The core system contains templates to use code resources of mime types `text/css
 and `application/javascript`.
 
 Again these resource are minified like in the static case with the [Tangram Gradle
-Plugin](Plugin.md), but now through an on the fly minification.
+Plugin](Plugin), but now through an on the fly minification.
 
 The template also include a distinction between small and larger codes, so that small
 code get included inline while larger codes are referenced by URL.

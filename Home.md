@@ -4,14 +4,14 @@ Dynamic Web Application Framework with Object Oriented Templating
 
 (and some editing - but it's really not yet a CMS.)
 
-- [Data Model](Model.md)
-- [URL Generation and Handling](Controller.md)
-- [View Implementations](View.md)
-- [Stylesheets and JavaScript](CSS_JS.md)
-- [Authentication and Authorization](AuthenticationAuthorization.md)
-- [Dependency Injection](DependencyInjection.md)
-- [Modules](Modules.md)
-- [Generic Editor](Editor.md)
+- [Data Model](Model)
+- [URL Generation and Handling](Controller)
+- [View Implementations](View)
+- [Stylesheets and JavaScript](CSS_JS)
+- [Authentication and Authorization](AuthenticationAuthorization)
+- [Dependency Injection](DependencyInjection)
+- [Modules](Modules)
+- [Generic Editor](Editor)
 - Generic Import and Export
 - Monitoring
 - Packaging Applications - cooperation with the logging of the application

@@ -1,6 +1,7 @@
 # Dealing with Stylesheet and JavaScript Codes
 
-Tangram is at several stages of the development process of a web application prepared to deal with Cascading Style Sheets (CSS) and JavaScript codes.
+Tangram is prepared to deal with Cascading Style Sheets (CSS) and JavaScript codes
+at several stages of the development process of a web application.
 
 ## Static Codes
 

@@ -21,7 +21,7 @@ situation.
 
 Just a few lines have to be added to your Gradle build script to use the plugin:
 
-```
+```java
 plugins {
   id "tangram.gradle.plugin" version "1.0.5"
 }
@@ -59,7 +59,7 @@ elements of the class path of the project. If one of the mentioned libraries is
 found, the corresponding byte-code transformation is applied to the appropriate
 step (post compile or pre jar creation).
 
-```
+```bash
 martin@nelson:~/proj/tangram/sites/naturinspiriert$ gradle clean build
 :clean
 :compileJava
@@ -175,7 +175,7 @@ be applied transparently.
 
 Some random examples:
 
-```
+```java
 dependencies {
   compile "org.pac4j:pac4j-openid:$versions.pac4j"
 
@@ -204,6 +204,6 @@ dependencies {
 ## Manual Mode
 
 Of course it is still possible to call the methods performing the different tasks
-directly like described in the 0.9 plugin blog post. This should only be necessary
-if you e.g. want to enhance files in the unit test section of your code, which is
-considered a very rare case.
+directly like described in the [0.9 plugin blog post](http://qiqiaoban.blogspot.de/2013/11/gradle-plugin-for-jpa-jdo-and-ebean.html).
+This should only be necessaryif you e.g. want to enhance files in the unit test
+section of your code, which is considered a very rare case.

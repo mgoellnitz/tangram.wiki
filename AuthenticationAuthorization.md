@@ -1,16 +1,79 @@
 # Authentication and Authorization
 
+Tangram provides a set of components to deal with authentication and authorization.
+While the authorization parts a very simple, then authentication architecture should
+be sufficient for nearly any use case. Of course the user's view to these features
+must be implemented suiting the needs of the web application.
+
+The authentication and authorization in Tangram heavily relies on the [pac4j][pac4j]
+project and consists of three main components:
+
+The authorization which is tailored towards the internal needs of tangram, using a
+subset of the authentication, defining URLs which do not need any authorization
+by the base system, and defining users which are authorized to use the internal
+components of tangram like the importer and exporter and the [Tangram Generic Editor]
+(Editor).
+
+The authentication component provides an abstraction layer for user authentication
+so that the web application has a uniform way to handle users and their logins.
+Also it supports login pages or login module on pages.
+
+Still the authentication component is independent of the login backend in use relying
+on a list of so called *login providers* which handle the login depending on the
+backend in use.
+
 ## Login Providers
 
-- Form
-- Basic Authentication
-- Twitter
-- Yahoo
-- Google
+A login provider is nothing else than a [pac4j][pac4j] Client implementation configured
+for your application using the [Dependency Injection](DependencyInjection) framework
+in use. The only thing Tangram adds to you configuration is the URL handling for login
+callbacks so that you don't have to deal with that at all.
 
-Anything supported by Pac4j
+In the default configurations Tangram comes with the form based login and http basic
+authentication login providers set up. Their are only missing a user base which is
+added through a *username to password* mapping (see below).
 
-For its internal purposes Tangram holds a list of login providers used when checking authorizations for the use of the internal facilities and redirecting to a login when the user is not authorized.
+Other logins can be easily added to be able to use twitter, google, Yahoo, and so on.
+
+E.g. to use [OAuth][oauth] based twitter logins with the provider name *twitter*
+you will have to setup an instance of the class `org.pac4j.oauth.client.TwitterClient`
+with the `name` *twitter* and a `secret` and a `key` provided by twitter.
+
+```xml
+  <!-- Example twitter login client -->
+  <bean id="yahooLogin" class="org.pac4j.oauth.client.TwitterClient">
+    <property name="name" value="twitter"/>
+    <property name="key" value="providedbytwitter"/>
+    <property name="secret" value="providedbytwitter"/>
+  </bean>
+```
+
+Yahoo [OpenID][openid] based login are even easier to set up, since the only need
+a name attached. The Springframework example for this case is
+
+```xml
+  <!-- Example additional login client -->
+  <bean id="yahooLogin" class="org.pac4j.openid.client.YahooOpenIdClient">
+    <property name="name" value="yahoo"/>
+  </bean>
+```
+
+Don't forget to add the [OpenID][openid] dependecy for [pac4j][pac4j] in this case:
+
+```Java
+dependencies {
+  ...
+  // For Yahoo OpenID example
+  runtime "org.pac4j:pac4j-openid:$versions.pac4j"
+  ...
+}
+```
+
+For its internal purposes Tangram holds a list of login providers as a subset of the
+login providers configured. This list is used when checking authorizations for the
+use of the internal facilities and redirecting to a login when the user is not authorized.
+
+Your application may decide to use this list or directly use any providers configured.
 
 ## Authentication Service
 
@@ -38,7 +101,12 @@ If you don't like the default login page are login fragment you can easily overr
 
 ## Free URLs
 
-Some URLs must not be considered when checking for login and redirecting to a login page in any case. These URLs are called "free URLs" and at least need to contain URLs for login handling. Be aware that also external login providers need redirecting URL internal to your application.
+Some URLs must not be considered when checking for login and redirecting to a login
+page in any case. These URLs are called "free URLs" and at least need to contain URLs
+for login handling. Be aware that also external login providers need a redirecting
+URL internal to your application to *come back* after login.
+
+spring free URL list example from an application.xml configuration file:
 
 ```xml
 <util:set id="freeUrls" value-type="java.lang.String">
@@ -53,27 +121,34 @@ Some URLs must not be considered when checking for login and redirecting to a lo
     <value>${tangram.servlet.path}/redirect/google</value>
 </util:set>
 ```
-spring free URL list example from an application.xml configuration file
+
+guicy free URL list from an example application's tangram.properties file:
 
 ```
 # urls free to access
 freeUrls=/s/stats,/s/login,/s/callback,/s/redirect/gae,/s/redirect/form,\
          /s/redirect/yahoo,/s/redirect/twitter,/s/login-form)
 ```
-guicy free URL list from an example application's tangram.properties file
+
+dinistiq free URL list in an application.properties example file:
 
 ```
 freeUrls=java.util.Set(/s/stats,/s/login,/s/callback,/s/redirect/form,\
                        /s/redirect/yahoo,/s/redirect/twitter,/s/login-form)
 ```
-dinistiq free URL list in an application.properties example file
 
 
 ## Username Password Mapping
 
-The basic authentication and the form authentication need a username to password mapping in order to check if login with username and credentials was valid.
+The basic authentication and the form authentication need a username to password
+mapping in order to check, if a login with username and credentials was valid.
 
-Internally this is achieved by a simple map mapping usernames to [SHA256][SHA256] hashes. When using the form or basic authentication this map must be present but obviously should only contain a very minimal set of logins which do not change very often (and at least one admin login).
+Internally this is achieved by a simple map mapping usernames to [SHA256][SHA256]
+hashes. When using the form or basic authentication this map must be present but
+obviously should only contain a very minimal set of logins which do not change
+very often (and at least one admin login).
+
+spring username password mapping example from an application xml configuration file:
 
 ```xml
 <util:map key-type="java.lang.String" value-type="java.lang.String"
@@ -86,7 +161,8 @@ Internally this is achieved by a simple map mapping usernames to [SHA256][SHA256
 
 </util:map>
 ```
-spring username password mapping example from an application xml configuration file
+
+guicy username password mapping from an application.groovy configuration example:
 
 ```groovy
 log.info("configuring name password mapping")
@@ -99,38 +175,45 @@ module.bind(module.stringStringMap).
   annotatedWith(Names.named("usernamePasswordMapping")).
   toInstance(mapping)
 ```
-guicy username password mapping from an application.groovy configuration example
+
+dinistiq username password mapping in a usernamePasswordMapping.properties example:
 
 ```
 admin=8c6976e5b5410415bde908bd4dee15dfb167a9c873fc4bb8a81f6f2ab448a918
 user=04f8996da763b7a969b1028ee3007569eaf3a635486ddab211d512c85b9df8fb
 ```
-dinistiq username password mapping in a usernamePasswordMapping.properties example
 
 
 ## Authorization
 
-Since the authorizations of a logged in user are a very application specific part, Tangram itself only deals with the needs of the content editing facility. Furthermore Tangram for this purpose only defined one role which is considered an "admin" role. Admins are allowed to use the editor and the tools from the Tangram based application.
+Since the authorizations of a logged in user are a very application specific part,
+Tangram itself only deals with the needs of some internal components. Furthermore
+Tangram for this purpose only defined one role which is considered an "admin" role.
+Admins are allowed to use the [Tangram Generic Editor](Editor) and other tools from
+the Tangram based application.
 
-Internally Tangram holds a list of admin users. Each user in this list is defined by the login provider to use and the username within that provider. (s.a.)
+Internally Tangram holds a list of admin users. Each user in this list is defined
+by the login provider to use and the username within that provider. (s.a.)
+
+spring admin list example from an application xml configuration file:
 
 ```xml
 <util:set id="adminUsers" value-type="java.lang.String">
   <value>form:admin</value>
 </util:set>
 ```
-spring admin list example from an application xml configuration file
+guicy admin list from an example application's tangram.properties file:
 
 ```
 # admin users to be allowed to edit content
 adminUsers=form:admin,basic:admin
 ```
-guicy admin list from an example application's tangram.properties file
+
+dinistiq admin list in an application.properties example file:
 
 ```
 adminUsers=java.util.Set(form:admin,basic:admin)
 ```
-dinistiq admin list in an application.properties example file
 
 ## Closed Applications
 
@@ -138,15 +221,21 @@ dinistiq admin list in an application.properties example file
 
 ## Dynamic Extensions
 
-Since users need to be added and removed more often than you might want to deploy your application, users and admin role can be defined in the repository.
+Since users need to be added and removed more often than you might want to deploy
+your application, users and admin role can be defined in the repository.
 
-You have to create and maintain a code resource with the annotation `users.properties` and the mime type `text/plain`. Each line of this resource maps a username to a [SHA256][SHA256] hash value like in the dinistiq example for the static case above.
+You have to create and maintain a code resource with the annotation `users.properties`
+and the mime type `text/plain`. Each line of this resource maps a username to a
+[SHA256][SHA256] hash value like in the dinistiq example for the static case above.
 
 ```
 jeff=2e0b8d61fa2a6959d254b6ff5d0fb512249329097336a35568089933b49abdde
 ```
 
-Also some of the users - be they defined within the application configuration or the repository - can be added to the list of users in the "admin" role. You simply have to add a mapping line "admins" with a comma separated list of additional admin users not presented statically in the application configuration.
+Also some of the users - be they defined within the application configuration or the
+repository - can be added to the list of users in the "admin" role. You simply have
+to add a mapping line "admins" with a comma separated list of additional admin users
+not presented statically in the application configuration.
 
 ```
 jeff=2e0b8d61fa2a6959d254b6ff5d0fb512249329097336a35568089933b49abdde

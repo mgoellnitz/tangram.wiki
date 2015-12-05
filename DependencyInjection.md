@@ -1,18 +1,34 @@
 # Dependency Injection
 
-Tangram heavily relies on Dependency Injection for the setup of the application created since it is intended to be a set of building blocks where any reasonable combination should be possible and come with a set of reasonable defaults which then can be customized by the application.
+Tangram heavily relies on Dependency Injection for the setup of the application created
+since it is intended to be a set of building blocks where any reasonable combination
+should be possible and come with a set of reasonable defaults which then can be customized
+by the application.
 
-While relying on Dependency Injection as such, Tangram tries to avoid to rely on a specific Dependency Injection implementation but provides glue codes for three solutions. This is achieved by the use of the standard Java JSR330 annotations.
+While relying on Dependency Injection as such, Tangram tries to avoid to rely on a
+specific Dependency Injection implementation but provides glue codes for three solutions.
+This is achieved by the use of the standard Java JSR330 annotations.
 
 ## Springframework
 
-Early versions of Tangram where more or less a specific setup of a Springframework based web application with a data layer not relying on the Springframework and some customized object oriented templating using Springframework views (JSPs in this case).
+Early versions of Tangram where more or less a specific setup of a [Springframework]
+[spring] based web application with a data layer not relying on the Springframework
+and some customized object oriented templating using Springframework views (JSPs in
+this case).
 
-This has completely changed and the Springframework is just one of the options removing most of the specific codes and leaving just a minimal set of these codes as a Tangram module.
+This has completely changed and the Springframework is just one of the options removing
+most of the specific codes and leaving just a minimal set of these codes as a Tangram
+module. So when using the Springframework, you have to add the dependency `tangram:tangram-spring`
+to our project.
 
-Of your the Springframework not only handles the setup of the application through Dependency Injection but also is responsible for the controller and the view part of the application. The model elements from the Springframework are not used, other elements are optional.
+The Springframework is not only responsible for the setup of your application' components
+through Dependency Injection but also handles the controller and the view part
+of the application. The model elements from the Springframework are not used by Tangram,
+other elements are optional and the use is completely your decision.
 
-When using the Springframework together with Tangram you are still free to use the Controller part, the Interceptors, and the like from the Springframework and don't need to use the Tangram specific elements like LinkHandlers.
+When using the Springframework together with Tangram you are still free to use the
+Controller part, the Interceptors, and the like from the Springframework directly
+and don't need to use the Tangram specific elements like LinkHandlers.
 
 ### Setup
 
@@ -78,7 +94,13 @@ When using the Springframework together with Tangram you are still free to use t
 ```
 Typical though minimal web.xml for the use of Tangram together with the Springframework
 
-As you can see from the example, you are expected to provide XML configuration elements and properties files to be automatically detected in a "tangram" folder of the resources and in the WEB-INF/tangram folder of the web application. You may add application specific additional paths but may not leave these two paths out, since the Tangram defaults and minimim configurations are provided in thes locations.
+As you can see from the example, you are expected to provide XML configuration elements
+and properties files to be automatically detected in a "tangram" folder of the resources
+and in the WEB-INF/tangram folder of the web application. You may add application specific
+additional paths but may not leave these two paths out, since the Tangram defaults and
+minimum configurations are provided in thes locations.
+
+application.xml configuration file example:
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
@@ -127,7 +149,8 @@ As you can see from the example, you are expected to provide XML configuration e
 
 </beans>
 ```
-application.xml configuration file example
+
+Springframework specific properties to be used in automatically included xml configuration files:
 
 ```
 # Can be changed in web.xml and must be the same value here
@@ -139,14 +162,69 @@ bean.factory.activate.caching=true
 # resource name in the app jar to invalidate cache if the app changes
 tangram.restart.cache.marker=org/tangram/example
 ```
-Springframework specific properties to be used in automatically included xml configuration files
 
 
 ## Google Guice with Guicy
 
+Unlike the other options for application setup using Dependecy Injection with Tangram,
+the Google Guice implementation is not just about using the means provided by Google
+Guice to define beans and inject values. To be able to provide the same level of
+reasonable defaults and means to override them, the Guice integration had to be extended.
+
 
 
 ## Dinistiq
+
+Although [Dinistiq][dinistiq] is a very simply Dependency Injection library, Tangram
+can be used in conjunction with it without any limitations.
+
+### Setup
+
+In the resource tree of your application you need a `dinistiq` and a `dinistiq/beans`
+subfolder. In the dinistiq folder you will place one or more properties files to
+manually set up some components there.
+
+Example properties file to setup java beans in the dinistiq scope:
+
+```properties
+loginProviders=java.util.Set(form,yahoo)
+yahooLogin=org.pac4j.openid.client.YahooOpenIdClient
+
+adminUsers=java.util.Set(form:admin,basic:admin)
+allowedUsers=java.util.HashSet
+freeUrls=java.util.Set(/s/stats,/s/login,/s/callback,/s/redirect/form,/s/redirect/yahoo,/s/redirect/twitter,/s/login-form)
+```
+
+In the beans folders, you can place properties files named after their respective
+bean to set up any optional or overridden values. In the above example, the yahooLogin
+is missing its name to correspond with the `loginProviders` set.
+
+*dinistiq/yahooLogin.properties:*
+
+```properties
+name=yahoo
+```
+
+Also beans set up by the Tangram base framework may be customized here, like - say - the
+database access or the packages where the data model can be found.
+
+*dinistiq/jdoConfigOverrides.properties:*
+
+```properties
+# hsqldb config example.
+javax.jdo.option.ConnectionDriverName=org.hsqldb.jdbcDriver
+javax.jdo.option.ConnectionURL=jdbc:hsqldb:file:db/hsqldb/tangram
+javax.jdo.option.ConnectionUserName=sa
+javax.jdo.option.ConnectionPassword=
+javax.jdo.option.Mapping=hsqldb
+```
+
+*dinistiq/beanFactory.properties:*
+
+```properties
+basePackages=org.tangram.example,org.tangram.nucleus
+```
+
 
 [dinistiq]: http://mgoellnitz.github.io/dinistiq/
 [guice]: https://github.com/google/guice/wiki

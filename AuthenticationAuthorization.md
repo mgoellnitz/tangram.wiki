@@ -22,6 +22,34 @@ Still the authentication component is independent of the login backend in use re
 on a list of so called *login providers* which handle the login depending on the
 backend in use.
 
+## Password checking Interceptor
+
+All the remaining bits and pieces of this chapter heavily rely on an interception instance
+which checks each and every http call if it is authenticated.
+
+Without this instance which provides essential handling of logged in users, non of the
+following components will work.
+
+There is no additional configuration of this component except the one presented here for
+the other components, since it is needed for cooperation with these components.
+
+Due to the fact that we have different types of web integation - Springframework and all 
+the others using the Java Servlet API directly - the details of the configuration of
+this interceptor vary, since there are two implementations of it: One as a Servlet API Filter,
+one as a Springframework interceptor.
+
+Springframework password interceptor configuration:
+
+(TODO)
+
+Google Guice configuration example with Guicy:
+
+(TODO)
+
+dinistiq configuration example:
+
+(TODO)
+
 ## Login Providers
 
 A login provider is nothing else than a [pac4j][pac4j] Client implementation configured
@@ -96,6 +124,12 @@ If you don't like the default login page, you can easily override it with the st
 
 
 ## Protected Content
+
+No automatic redirect to login pages.
+
+Login may be a fragment.
+
+Be aware to hide stuff yourself.
 
 If you don't like the default login page are login fragment you can easily override it with the standard Tangram view means.
 

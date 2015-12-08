@@ -47,9 +47,10 @@ deal with the necessary HTTP headers to allow for caching allong the delivery ch
 The default cache times for CSS and JavaScript are seven days and can be configured
 in you application in the view settings map.
 
-```
+viewSettings.properties defaults from the tangram core system:
+
+```properties
 cssCacheTime=10080
 jsCacheTime=10080
 imageCacheTime=10080
 ```
-viewSettings.properties defaults from the tangram core system.

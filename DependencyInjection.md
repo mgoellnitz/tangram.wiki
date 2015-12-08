@@ -32,6 +32,8 @@ and don't need to use the Tangram specific elements like LinkHandlers.
 
 ### Setup
 
+Typical though minimal web.xml for the use of Tangram together with the Springframework:
+
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <web-app xmlns="http://java.sun.com/xml/ns/javaee" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
@@ -92,7 +94,6 @@ and don't need to use the Tangram specific elements like LinkHandlers.
 
 </web-app>
 ```
-Typical though minimal web.xml for the use of Tangram together with the Springframework
 
 As you can see from the example, you are expected to provide XML configuration elements
 and properties files to be automatically detected in a "tangram" folder of the resources

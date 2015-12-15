@@ -1,6 +1,6 @@
 # Tangram
 
-![Tangram](tangram-logo.png) Dynamic Web Application Framework with Object Oriented Templating
+Dynamic Web Application Framework with Object Oriented Templating
 
 (and some editing - but it's really not yet a CMS.)
 

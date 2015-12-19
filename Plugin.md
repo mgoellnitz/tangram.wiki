@@ -103,14 +103,23 @@ Additionally it is possible to switch of the byte code transformation for JPA an
 classes by adding to your build file
 
 ```java
-// build.gradle:
-enhancer.enabled=false
+  // build.gradle:
+  enhancer.enabled=false
 ```
 
 in case this might be necessary e.g. to only use the other parts of the plugin. Also
 EclipseLink, Hibernate, and OpenJPA support the use of plain Java classes without the
 byte-code transformation.
 
+If you don't use the web app underlying / overlaying you can avoid the small overhead
+of this process by switching of the extraction and combination with the following
+switch:
+
+```java
+  // build.gradle:
+  overlay.enabled=false
+```
+*version 1.1 feature*
 
 ## JavaScript and CSS Minification
 

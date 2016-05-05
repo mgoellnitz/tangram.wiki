@@ -119,10 +119,10 @@ The `.viewname` is omitted for the default view of a class.
 If Templates are part of your dynamic codes, they need to be placed in code resources
 in the repository.
 
-Any code resource with mime type `text/html` or `text/xml` is interpreted as a
-potential [Apache Velocity][velocity] template. The Annotation should be of the form
-`package.ClassName.viewname` where the `.viewname` part is optional to mark default
-views for a certain class.
+Any code resource with mime type `text/html`, `text/x-markdown`, or `text/xml` is 
+interpreted as a potential [Apache Velocity][velocity] template. The Annotation 
+should be of the form `package.ClassName.viewname` where the `.viewname` part is 
+optional to mark default views for a certain class.
 
 Available Apache Velocity views have precedence over Java Server Pages with an
 otherwise identical setup.

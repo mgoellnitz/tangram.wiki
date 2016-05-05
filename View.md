@@ -91,6 +91,11 @@ are added to the scope of the template used for viewing and may be access by the
 name. This name is returned by the Shim or ViewShim implementation and defaults to
 the implementation base class name without the package.
 
+Since a complete page is generated through the use of a calling sequence of different
+templates, it is also possible for shims to knwo and use each other.
+
+Shims implementing the ShimProviderAware interface receive a shim provider instance
+to access shims for the current request.
 
 ## Java Server Pages
 

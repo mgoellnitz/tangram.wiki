@@ -8,9 +8,17 @@ The foundation of data driven web applications obviously is the data model. To a
 - EBean
 - Tangram specific Model Elements
 
-# Tangram JDO
+# JDO
 
 The first implementation of a storage layer for Tangram was the Java Data Objects (JDO) implementation [DataNucleus Access Plattform][datanucleus]
+
+# CoMA
+
+# JPA
+
+# EBean
+
+# Morphia
 
 # Tangram specific Model Elements
 

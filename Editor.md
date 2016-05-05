@@ -96,6 +96,16 @@ It is the responsibility of the application setup, that these URLs should be acc
 through https preferably.
 
 
+## Filtering
+
+Since content elements don't necessarily provide things like folders to structure
+the storage of content, the tangram editor provides a generic filtering facility
+based on the contents of properties. Thus keywords, title, or even folder like
+paths can be used to filter content.
+
+The editor stors the filter settings for each content type available.
+
+
 ## Configuration
 
 Since some scenarios of Tangram are weak about referential integrity, the "delete"

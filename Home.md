@@ -17,6 +17,7 @@ Dynamic Web Application Framework with Object Oriented Templating
 - Packaging Applications - cooperation with the logging of the application
 - Tangram on OpenShift
 - Tangram on the Google App Engine
+- [Logging considerations for the used components](LibLogging)
 
 ## Example Applications
 

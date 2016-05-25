@@ -1,10 +1,11 @@
 # Logging in the external Components
 
-Tangram uses a broad range of libraries which of course do some logging if appropriate. The
-experiences and notes reflecting this are collected in this document.
+Tangram uses a broad range of libraries which of course do some logging if 
+appropriate. The experiences and notes reflecting this are collected in this 
+document.
 
-Especially a mapping of libraries to their used logging framework is usefull for the setup of
-the application using all these libraries together.
+Especially a mapping of libraries to their used logging framework is usefull for 
+the setup of the application using all these libraries together.
 
 ## java.util.logging (jul)
 
@@ -16,13 +17,14 @@ Hibernate and EBean directly use this API like Tangram does.
 
 ## apache commons logging (jcl)
 
-Once a favoured API it is now on the "don't use" list for most external components. But there
-is one candidate which still uses it and you will have to work around that: The Springframework.
+Once a favoured API it is now on the "don't use" list for most external components. 
+But there is one candidate which still uses it and you will have to work around 
+that: The Springframework.
 
 ## Special Cases
 
-For [EclipseLink](https://wiki.eclipse.org/EclipseLink/Examples/JPA/Logging) there is a special
-logging adaptor to get slf4j logging.
+For [EclipseLink](https://wiki.eclipse.org/EclipseLink/Examples/JPA/Logging) 
+there is a special logging adaptor to get slf4j logging.
 
 ```
 https://github.com/PE-INTERNATIONAL/org.eclipse.persistence.logging.slf4j
@@ -55,16 +57,17 @@ Or in the more wordy syntax of persistence.xml
 
 ## Caveats
 
-Some of the libraries used in Tangram use the java.util.logging facility while most of the used
-components use slf4j. Despite this, it is not a good idea to include the jul-to-slf4j bridge in
-the respective modules hard wired in the dependencies for two reasons:
+Some of the libraries used in Tangram use the java.util.logging facility while 
+most of the used components use slf4j. Despite this, it is not a good idea to 
+include the jul-to-slf4j bridge in the respective modules hard wired in the 
+dependencies for two reasons:
 
 - The use of the bridge is relatively expensive
-- It cannot be used in conjunction with the slf4j-jul adapter, which might be necessary in certain
-  environments
+- It cannot be used in conjunction with the slf4j-jul adapter, which might be 
+  necessary in certain environments
 
-As a result it is app to the application so select the bridge/adaptor which fits best for the
-situation of the very application.
+As a result it is app to the application so select the bridge/adaptor which fits 
+best for the situation of the very application.
 
 ## Still to be investigates
 

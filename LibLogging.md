@@ -9,11 +9,19 @@ the setup of the application using all these libraries together.
 
 ## java.util.logging (jul)
 
-Google Guice and DataNucleus Accessplattform use this facility.
+Google Guice and DataNucleus Accessplattform use this facility. Unfortunately it 
+is not possible to redirect the DataNucleus log output to slf4j using the
+jul-to-slf4j bridge. 
 
 ## Simple Logging Facade for Java (slf4j)
 
 Hibernate and EBean directly use this API like Tangram does.
+
+## Log 4j
+
+If a log4j API is present on the classpath, DataNucleus switches to this facility.
+You can redirect the DataNucleus output using "DataNucleus" as the logging 
+prefix using the log4j-over-slf4j bridge.
 
 ## apache commons logging (jcl)
 

@@ -1,5 +1,8 @@
 # Implementing Views with Tangram
 
+The templating concept - not so much the presented templating languages itself -
+are a key aspect of what Tangram is about since it cannot be found in many other
+frameworks that way.
 
 ## Object Oriented Templating
 
@@ -15,14 +18,14 @@ So any rendering of pages, images, and the like is triggered by a (mode, view) t
 (Like the Springframework calls it ModelAndView).
 
 The difference between Tangram and some other rendering frameworks is the way the
-Template lookup takes place. Tangram interprets the view name a an object oriented
+template lookup takes place. Tangram interprets the view name a an object oriented
 viewing method name. Thus the template called depends on the class of the model.
 
 Let us have a look at an example which still ignores the viewing technology used
 (e.g. JSP or Apache Velocity).
 
-The handling of URL /u returns an instance a of class A and the information that
-a view with name v should be used for that instance.
+The handling of URL /u returns (at least) two things: An instance a of class A 
+and the information, that a view with name v should be used for that instance.
 
 To fully understand what Tangram does with this information, you additionally have
 to know, that class A is a subclass of class B, and that class A implements interface
@@ -54,11 +57,16 @@ way into account. So the implemented interfaces of class A still have precedence
 over the interfaces implemented by B, but the hierarchy of classes has precedence
 over the interfaces in general.
 
-As the last layer for the template resolution, there may be more the one set of templates
-in the system. Tangram comes with JSP based templating from files or resources and
-an Apache Velocity based templating where the templates are stored in data storage
-backed instances.
+Be aware that classes implemented in groovy placed in the storage backend in use
+an added to the list of available classes - for models or other purposes - may
+loose their package information during this process. So a class named 
+`org.example.Test` in Groovy may need the templates named `Test.view` instead
+of `org.example.Test.view`.
 
+As the last layer for the template resolution, there may be more than one set of 
+templates in the system. Tangram comes with JSP based templating from files or 
+resources and an Apache Velocity based templating where the templates are stored 
+in data storage backed instances.
 
 ## Dynamic View Support Codes
 
@@ -106,13 +114,16 @@ JSPs as views for the object oriented templating must be placed in special subdi
 of the `WEB-INF/view/jsp` base folder and have certain names to be recognized as
 views with for a given class and view name.
 
-The subdirectory must be named like the Java package of the class the view is intended
-for. You don't have to present this as a structure of subdirectories like for Java
-codes.
+The subdirectory must be named like the Java package of the class the view is 
+intended for. You don't have to present this as a structure of subdirectories like 
+for Java codes. So templates for the classes in package `org.example` must be placed 
+in the folder `WEB-INF/view/jsp/org.example`.
 
-The JSP template name is the classes base name with the view name separated with a `.`.
-The `.viewname` is omitted for the default view of a class.
-
+The JSP template name is the classes base name with the view name separated with 
+a `.`. The `.viewname` is omitted for the default view of a class. So the default
+view for class `org.example.Thing` is `Things.jsp` in folder `WEB-INF/view/jsp/org.example`.
+The view `view` for that class is named `Things.view.jsp` - obviously in the same
+folder.
 
 ## Apache Velocity
 

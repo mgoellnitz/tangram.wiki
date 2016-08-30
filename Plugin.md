@@ -19,13 +19,36 @@ situation.
 
 ## Usage
 
-Just a few lines have to be added to your Gradle build script to use the plugin:
+Just a few lines have to be added to your Gradle build script to use the plugin
+with a stable release version:
 
 ```java
 plugins {
-  id "tangram.gradle.plugin" version "1.0.5"
+  id "tangram.tools" version "1.1.2"
 }
 ```
+
+Snapshot versions need a few more lines for the "old style" gradle plusing usage:
+
+```Java
+buildscript {
+  repositories {
+    // Only used for tangram snapshots
+    maven { url "http://oss.jfrog.org/artifactory/oss-snapshot-local" }
+    jcenter()
+  }
+  dependencies {
+    // Cannot work with the version labels from the tangram plugin here
+    classpath 'tangram:gradle-plugin:1.2-SNAPSHOT'
+  }
+}
+
+...
+
+// Use the plugin section to integrate this if you are not in a multiproject environment
+apply plugin: 'tangram.tools'
+```
+Parts of a build.gradle for tangram using its plugin.
 
 All of the following steps described here take place without any additional
 configuration.

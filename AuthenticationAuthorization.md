@@ -238,7 +238,42 @@ The http request handling in the interceptor is delegated to the authorization s
 
 ## Closed Applications
 
-(TODO)
+With the default settings the application - not the Tangram editor - is open to
+the public. The authentication framework supports the application in implementing
+its own security model.
+
+If the model is that simple, that like with the editor all pages are only visible
+for a set of users, there is an easy solution which is also inteded for the
+development phase of an application where it should be avaible on the internet
+but only to a closed set of reviewing people / first friendly users.
+
+In addition to the list of admin users there is a list of allowed users which
+is empty by default making the application globally available.
+
+When you enter a list of users with annotated login providers where like with
+the admin users list, you get a globally protected application which requires
+login for every access.
+
+spring allowed user list example from an application xml configuration file:
+
+```xml
+<util:set id="allowedUsers" value-type="java.lang.String">
+  <value>form:admin</value>
+  <value>form:mike</value>
+</util:set>
+```
+guicy allowed user list from an example application's tangram.properties file:
+
+```
+# allowed users to log into the application
+allowedUsers=form:admin,form:mike
+```
+
+dinistiq allowed user list in an application.properties example file:
+
+```
+allowerUsers=java.util.Set(form:admin,form:mike)
+```
 
 ## Dynamic Extensions
 

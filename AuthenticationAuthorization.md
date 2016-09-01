@@ -260,7 +260,16 @@ not presented statically in the application configuration.
 
 ```
 jeff=2e0b8d61fa2a6959d254b6ff5d0fb512249329097336a35568089933b49abdde
-admins=form:user,form:jeff
+adminUsers=form:user,form:jeff
+```
+
+If your are using a globally protected application - the static list "allowedUsers"
+is not empty - you also can add allowed users dynamically:
+
+```
+jeff=2e0b8d61fa2a6959d254b6ff5d0fb512249329097336a35568089933b49abdde
+adminUsers=form:user
+allowedUsers=form:user,form:jeff
 ```
 
 [SHA256]: http://www.xorbin.com/tools/sha256-hash-calculator

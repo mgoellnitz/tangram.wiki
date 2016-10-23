@@ -138,4 +138,24 @@ optional to mark default views for a certain class.
 Available Apache Velocity views have precedence over Java Server Pages with an
 otherwise identical setup.
 
+## Generic JSON Views
+
+Since it is a common case to output data in JSON format today, Tangram includes
+a set of generic JSP base views for some common Java JSON libraries:
+
+* [The Java EE standard JSON library][javax.json]
+* [The old but common org.json library][org.json]
+* [Google gson][gson]
+
+So if your target descriptor contains an instance of one of the following classes,
+the default view will output a JSON syntax representation of the given object:
+
+* org.json.JSONArray
+* org.json.JSONObject
+* javax.json.JsonStructure
+* com.google.gson.JsonElement
+
+[javax.json]: https://docs.oracle.com/javaee/7/api/javax/json/package-summary.html
+[org.json]: https://github.com/stleary/JSON-java
+[gson]: https://github.com/google/gson
 [velocity]: http://velocity.apache.org/

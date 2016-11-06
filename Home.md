@@ -19,6 +19,8 @@ Dynamic Web Application Framework with Object Oriented Templating
 - Tangram on the Google App Engine
 - [Logging considerations for the used components](LibLogging)
 
+- [Development Notes](develop/home)
+
 ## Example Applications
 
 To illustrate the usage consistently in one setup, there are a number of very small

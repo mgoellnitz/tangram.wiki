@@ -4,6 +4,7 @@ Dynamic Web Application Framework with Object Oriented Templating
 
 (and some editing - but it's really not yet a CMS.)
 
+- Gradle General Purpose Plugin [`tangram.tools`](Plugin)
 - [Data Model](Model)
 - [URL Generation and Handling](Controller)
 - [View Implementations](View)

@@ -1,4 +1,4 @@
-# Tanram Gradle Plugin
+# Tangram Gradle Plugin
 
 During the development of the Tangram framework project a set of build related
 things went into a plugin for the Gradle tool.
@@ -12,10 +12,9 @@ applications needing
 - Minification of CSS and JavaScript codes to be placed in WAR artifacts
 - Support underlying of WAR files into others (similar to overlays)
 
-The good news for today is, that with the latest version 1.0.5 the plugin can
-be used from the central Gradle plugins repository with the - not very surprising -
-id tangram.gradle.plugin. So some of the usage notes have to be aligned with this
-situation.
+The good news for today is, that starting with version 1.0.5 the plugin can be 
+used from the central Gradle plugins repository with the id `tangram.tools`. So 
+some of the usage notes have to be aligned with this situation.
 
 ## Usage
 
@@ -24,7 +23,7 @@ with a stable release version:
 
 ```java
 plugins {
-  id "tangram.tools" version "1.1.2"
+  id "tangram.tools" version "1.1.3"
 }
 ```
 

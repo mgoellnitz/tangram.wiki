@@ -13,8 +13,7 @@ applications needing
 - Support underlying of WAR files into others (similar to overlays)
 
 The good news for today is, that starting with version 1.0.5 the plugin can be 
-used from the central Gradle plugins repository with the id `tangram.tools`. So 
-some of the usage notes have to be aligned with this situation.
+used from the central Gradle plugins repository with the id `tangram.tools`.
 
 ## Usage
 

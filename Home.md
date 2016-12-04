@@ -29,3 +29,5 @@ but complete and well commented example applications implemented using all combi
 of the Tangram framework.
 
 [github.com Tangram Example Applications](http://github.com/mgoellnitz/tangram-examples)
+
+[gimmick:theme](slate)

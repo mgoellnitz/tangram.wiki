@@ -9,6 +9,7 @@ The available ORMs / storage backends are:
 - Java Data Objects (JDO)
 - CoreMedia Adaptor (CoMA)
 - MongoDB Morphia
+- Objectify
 - Java Persistence API (JPA)
 - EBean
 
@@ -43,6 +44,14 @@ of the classes in the code parts of the content repository.
 
 # CoMA
 
+Through the CoreMedia Adaptor CoMA it is possible to use the Database of a
+CoreMedia (versions 5.2/2008 and up) Content Server - Content Management Server,
+Master Live Server, Replication Live Server - as the read only data source for
+a tangram instance.
+
+The mapping of content to Java instances is quite limited at the moment since
+though.
+
 # JPA
 
 Tangram contains a module JPA to use Java Persistence API based model implementations
@@ -53,7 +62,7 @@ after the compilation of the model describing classes. This byte code transforma
 is called "enhancing" with DataNucleus, Hibernate, and OpenJPA while EclipseLink
 calles it "weaving".
 
-This being said it is abvious that special variants of the module need to be
+This being said it is obvious that special variants of the module need to be
 available containing byte code transformed class files for the JPA implementation
 in use.
 
@@ -81,8 +90,8 @@ choice - which is very well supported with JDO/DataNucleus and supported with
 some JPA implementations - you can consider using the Morphia Java API for
 MongoDB.
 
-With the Morphia solution it is also possible to place model classes as code resources
-in the in turn Morphia based storage backend.
+With the Morphia solution it is also possible to place model classes as code 
+resources in the - in turn - Morphia based storage backend.
 
 These classes are created as instances of `org.tangram.morpcia.Code` with a 
 mime type of `application/x-groovy`. The code needs too be a full entity class 
@@ -96,6 +105,13 @@ model classes and can be used like standard Java based Morphia model classes
 (Entities in Morphia lingo). Update of the additional classes for models is 
 handled by a Tangram component internally on startup or any change of the classes 
 in the code parts of the content repository.
+
+# Objectify
+
+Another data model layer option which is also related to a given backend is
+Objectify. It can be used in conjunction with the data store of the Google App 
+Engine. It forms the foundation of a new Google App Engine support for
+Tangram.
 
 
 # Tangram specific Model Elements

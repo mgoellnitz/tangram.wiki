@@ -4,7 +4,7 @@
 
 ## 1.2:
 
-![58%](https://dummyimage.com/406x32/000000/FFFFFF.png&text=58%25)![16%](https://dummyimage.com/112x32/606060/FFFFFF.png&text=16%25)![26%](https://dummyimage.com/182x32/eeeeee/004080.png&text=26%25)
+![58%](https://dummyimage.com/290x30/000000/FFFFFF.png&text=58%25)![16%](https://dummyimage.com/80x30/606060/FFFFFF.png&text=16%25)![26%](https://dummyimage.com/130x30/eeeeee/808080.png&text=26%25)
 
 58% (7 / 12) completed 
 16% (2 / 12) in progress
@@ -24,7 +24,7 @@
 
 ## Backlog:
 
-![22%](https://dummyimage.com/154x32/606060/FFFFFF.png&text=22%25)![78%](https://dummyimage.com/546x32/eeeeee/004080.png&text=78%25)
+![22%](https://dummyimage.com/110x30/606060/FFFFFF.png&text=22%25)![78%](https://dummyimage.com/390x30/eeeeee/808080.png&text=78%25)
 
 0% (0 / 9) completed 
 22% (2 / 9) in progress
@@ -41,7 +41,7 @@
 
 ## Heap:
 
-![100%](https://dummyimage.com/700x32/eeeeee/004080.png&text=100%25)
+![100%](https://dummyimage.com/500x30/eeeeee/808080.png&text=100%25)
 
 0% (0 / 7) completed 
 0% (0 / 7) in progress

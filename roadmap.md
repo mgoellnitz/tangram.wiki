@@ -4,7 +4,11 @@
 
 ## 1.2:
 
-58% (7 / 12) completed
+![58%](https://dummyimage.com/464x35/000000/FFFFFF.png&text=58)
+![16%](https://dummyimage.com/128x35/606060/FFFFFF.png&text=16)
+![26%](https://dummyimage.com/208x35/eeeeee/004080.png&text=26)
+
+58% (7 / 12) completed 
 16% (2 / 12) in progress
 
 * 497447 Redirecting controller hooks result in a NullPointerException when redirecting (New)
@@ -22,7 +26,10 @@
 
 ## Backlog:
 
-0% (0 / 9) completed
+![22%](https://dummyimage.com/176x35/606060/FFFFFF.png&text=22)
+![78%](https://dummyimage.com/624x35/eeeeee/004080.png&text=78)
+
+0% (0 / 9) completed 
 22% (2 / 9) in progress
 
 * 400211 Https for the Editor (New)
@@ -37,7 +44,9 @@
 
 ## Heap:
 
-0% (0 / 7) completed
+![100%](https://dummyimage.com/800x35/eeeeee/004080.png&text=100)
+
+0% (0 / 7) completed 
 0% (0 / 7) in progress
 
 * 125584 Custom Warm Up Servlet for Tangram/GAE (New)

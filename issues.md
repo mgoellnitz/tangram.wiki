@@ -1,0 +1,376 @@
+# Tangram Issues
+
+For tangram we right now have four areas of issues and ideas we collect: 
+The version `1.2` currently under development, the version `1.1` in maintenance, 
+the idea collection `backlog', and the `heap` of stuff we don't want to forget 
+but  don't  actively work on.
+
+[Roadmap](roadmap)
+
+
+## 618085 Remove runtime definition of copy -spec (New)
+
+*1.2* - Currently assigned to: `Martin Göllnitz`
+
+### Priority: Low
+
+### Description
+
+In webapp.gradle:50 gradle now complains about a runtime definition of a 
+copy-spec instead of a static one.
+
+
+## 617416 Add new Google App Engine support (In Progress)
+
+*1.2* - Currently assigned to: `Martin Göllnitz`
+
+### Priority: Low
+
+### Description
+
+When we now can move ahead to new interfaces for storage, we should again take 
+a look at it with objectify.
+
+
+## 617413 Update to new Enhancer Interface in Hibernate 5.2.5 (New)
+
+*1.2* - Currently assigned to: `Martin Göllnitz`
+
+### Priority: High
+
+### Description
+
+Author: `Martin Göllnitz`
+Hibernate 5.2.5 eliminates the old access to the enhancment class fixed to a 
+javassist based backend. We now face the job to go over to a generic approach 
+which might use javassist or bytebuddy as a backend.
+
+The default now should be bytebuddy.
+
+The instanciation of the classes implementing the stuff which now is just 
+interfaces is pretty unclear. The was no documentation of the really major 
+change found so far.
+
+
+## 605642 Update web.xml et al to servlet 3.0 (Resolved)
+
+*1.2*
+
+### Priority: High
+
+### Description
+
+The web.xml still reference servlet 2.5 values and some other files may do so also.
+
+
+## 585229 Make allowedUsers dynamically extendable (Resolved)
+
+*1.2*
+
+### Priority: Low
+
+### Description
+
+All users from the users.properties should be added to the allowedUsers set.
+
+
+## 584617 Dynamic Model Extension for Morphia (Resolved)
+
+*1.2* - Currently assigned to: `Martin Göllnitz`
+
+### Priority: Low
+
+### Description
+
+Like DataNucleus JDO with its ClassRepositoryEnhancer morphia can be extended 
+with dynamic means to extend the set of model classes at runtime.
+
+
+## 583410 Add CodeResource implementions to (read-only) Coma (In Progress)
+
+*1.2* - Currently assigned to: `Martin Göllnitz`
+
+### Priority: Low
+
+### Description
+
+Implement CodeResource with Coma means.
+Discover CodeResource instances in CM repository.
+Make the mapping configurable/implementable.
+Add notifiers on changes.
+
+
+## 573611 Update der artifactory gradle module (New)
+
+*Backlog*
+
+### Priority: Normal
+
+### Description
+
+Im Moment ist Version 4.4.0 aktuell."
+
+
+## 564938 Generic type safe query objects (Resolved)
+
+*1.2*
+
+### Priority: Normal
+
+### Description
+
+Many of the supporrted storage APIs cannot rely on query-strings (anymore) to 
+use the full neede selection functionality. We need to change the tangram APIs 
+with breaking changes to support typed query objects, if it is possible at all.
+
+
+## 551877 Support strange numbering scheme in CodeMirror patchlevels (Resolved)
+
+*1.2*
+
+### Priority: Low
+
+### Description
+
+CodeMirror uses e.g. 5.14 for releases and subsequently 5.14.2 for patchlevels. 
+So the 5.14.0 is missing - but not in all places. In some areas the .0 has to be 
+appended, while the .2 always has to be appended.
+
+
+## 550773 Fix queries for morphia (Resolved)
+
+*1.2*
+
+### Priority: High
+
+### Description
+
+Morphia doesn't support queries of any kind so far since it is missing a query 
+language which the tangram API relies on.
+
+
+## 497447 Redirecting controller hooks result in a NullPointerException when redirecting (New)
+
+*1.2* - Currently assigned to: `Martin Göllnitz`
+
+### Priority: High
+
+### Description
+
+To indicate redirection a null model - not an empty mode - is used, while the 
+AbstractTemplateResolver cannot handle such cases. One of the two needs to be 
+changed.
+
+Question: Is the null model an indicator for other parts of the code?
+
+
+## 485576 Tangram JPA Eclipselink, OpenJPA can delete objects which are still being referenced (New)
+
+*Backlog* - Currently assigned to: `Martin Göllnitz`
+
+### Priority: Normal
+
+### Description
+
+Author: `Martin Göllnitz`
+
+It is unclear right now, why the underlying database layers support such deletions. 
+We rely fully on the referential integrity checks of the storage layer.
+
+
+## 436702 Generic JSON Output (Resolved)
+
+*1.2*
+
+### Priority: Normal
+
+### Description
+
+We want to support the most common JSON libraries and representations with 
+generic templatates which output JSON.
+
+
+## 433233 CDN Integration HTTP Headers for nearly everything (New)
+
+*Backlog* - Currently assigned to: `Martin Göllnitz`
+
+### Priority: Normal
+
+### Description
+
+Right at the moment our tests with CloudFlare show, that there are too few 
+requests which actually can be cached out of the box with Tangram. HTML pages 
+don't receive caching oriented HTTP headers and even CSS have problems, perhaps 
+with the interpretation of the expiry date.
+
+
+## 426077 CDI Injection with @Named (New)
+
+*Heap*
+
+### Priority: Low
+
+### Description
+
+We'd like to have a solution for String sets, Maps, and for the pac4j AuthenticationClient 
+instances.
+
+
+## 409231 Datanucleus 3.1 (enhancer) cannot inherit lists of references (In Progress)
+
+*Backlog*
+
+### Priority: Low
+
+### Description
+
+If a certain PersistenceCapable class definition inherits lists of references 
+from its superclass, those lists cannot be used. (Example: RootTopic subTopics, 
+elements, and relatedContainers)
+
+
+## 408412 Migrate to FreeMarker (New)
+
+*Backlog*
+
+### Priority: Normal
+
+### Description
+
+We can now leave behind the old velocity engine, which doesn't seem to be under 
+active development anymore, and go ahead to FreeMarker.
+
+
+## 408411 Migrate to commons-lang3 (New)
+
+*Backlog*
+
+### Priority: Low
+
+### Description
+
+Tangram depends on lang (2) through its velocity dependency and lang3 through 
+its pac4j dependency. We tend to use the latter for the future as the single 
+dependency.
+
+
+## 403349 Programmed Views (New)
+
+*Heap*
+
+### Priority: Low
+
+### Description
+
+How about view programmed in Groovy or Java - and not only Velocity or JSP as it 
+is the case right now.
+
+
+## 402484 Default dispatcher path ändern (New)
+
+*Backlog*
+
+### Priority: Low
+
+### Description
+
+The default value for the dispatcher path right now is /s - and none of the 
+examples changes it.
+
+We could decide to make this a required parameter so the the GenericLinkFactory 
+can used it as an @Inject @Named mandatory field. In such a case it could be 
+read with any DI Container directly via injection.
+
+
+## 402464 @LinkHandler automatically registered with MetaLinkHandler (New)
+
+*Heap*
+
+### Priority: Low
+
+### Description
+
+It would be easier to use and configure the system, if @LinkHandler instances 
+were automatically injection into the or registered with the MetaLinkHandler 
+instance.
+
+
+## 400211 Https for the Editor (New)
+
+*Backlog*
+
+### Priority: Normal
+
+### Description
+
+It would be great if we had means to ensure HTTPS usage for the editor - and 
+probably for other areas of the Tangram based application as well.
+
+
+## 398524 Boot to Tangram (In Progress)
+
+*Backlog*
+
+### Priority: Normal
+
+### Description
+
+Right now Tangram fully relies on containers separate from the building and 
+packaging of the Tangram system. It might be a good idea to support a self-contained 
+Tangram based application packaging.
+
+We postponed this topic since the gretty plugin brought as a very nice interim 
+solution half the way.
+
+
+## 332697 Optional injections are done too late with CDI (New)
+
+*Heap*
+
+### Priority: Low
+
+### Description
+
+Through the use of the Tangram.properties file additional values can be injected 
+into the beans prepared by CDI, like it can be accomplished with XML-files for 
+the Spring Framework or the the properties files of dinistiq.
+
+At the moment we were only able to let this take place after the call of the 
+method marked as @PostConstruct which is obviously too late.
+
+Still we don't want eager injections via @Inject for each and every injection 
+point and we don't want to make beans capable of a split or doubled init process.
+
+
+## 139722 Use Spring base typeconverters (New)
+
+*Heap* - Currently assigned to: `Martin Göllnitz`
+
+### Priority: Low
+
+### Description
+
+This might reduce or easy the custom conversion implementations we did so far.
+
+
+## 137490 Do we want to use the ckeditor taglib? (New)
+
+*Heap*
+
+### Priority: Low
+
+### Description
+
+http://docs.cksource.com/CKEditor_3.x/Developers_Guide/Java/Integration
+
+
+## 125584 Custom Warm Up Servlet for Tangram/GAE (New)
+
+*Heap*
+
+### Priority: Low
+
+### Description
+
+When using the Google App Engine, startup times are a crucial factory. Perhaps 
+not only faster startup but also a custom warm up might help there.

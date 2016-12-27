@@ -24,7 +24,7 @@ Dynamic Web Application Framework with Object Oriented Templating
 
 ## Issues and Ideas
 
-* [Issue Collection](issues)
+* [Issue and Idea Collection](issues)
 * [Current Roadmap](roadmap)
 
 The issues have been migrated from [Redmine](https://www.redmine.org/) on
@@ -41,10 +41,10 @@ The issues have been cleaned up and translated so we now even have parts of the
 history here. You should be able to find the corresponding notes for GIT
 commits here.
 
-[Issue based Changes introduced with Release 1.1](1.1)
-[Issue based Changes introduced with Release 1.0](1.0)
-[Issue based Changes introduced with Release 0.9](0.9)
-[Issue based Changes introduced with Release 0.8](0.8)
+* [Issue based Changes introduced with Release 1.1](1.1)
+* [Issue based Changes introduced with Release 1.0](1.0)
+* [Issue based Changes introduced with Release 0.9](0.9)
+* [Issue based Changes introduced with Release 0.8](0.8)
 
 These lists - obviously - don't describe all changes introduced with the 
 releases  and are thus an addendum to the correponding release descriptions 

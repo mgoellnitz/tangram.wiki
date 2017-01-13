@@ -32,7 +32,7 @@ When we now can move ahead to new interfaces for storage, we should again take
 a look at it with objectify.
 
 
-## 617413 Update to new Enhancer Interface in Hibernate 5.2.5 (New)
+## 617413 Update to new Enhancer Interface in Hibernate 5.2.6 (in progress)
 
 *1.2* - Currently assigned to: `Martin Göllnitz`
 
@@ -40,8 +40,7 @@ a look at it with objectify.
 
 ### Description
 
-Author: `Martin Göllnitz`
-Hibernate 5.2.5 eliminates the old access to the enhancment class fixed to a 
+Hibernate 5.2.6 eliminates the old access to the enhancement class fixed to a 
 javassist based backend. We now face the job to go over to a generic approach 
 which might use javassist or bytebuddy as a backend.
 
@@ -51,6 +50,10 @@ The instanciation of the classes implementing the stuff which now is just
 interfaces is pretty unclear. The was no documentation of the really major 
 change found so far.
 
+
+Martin Goellnitz / Fri, 13 Jan 2017 02:51:17 [555e1f5463e8f46dc03b487f216dbcdc77f674e3](https://github.com/mgoellnitz/tangram/commit/555e1f5463e8f46dc03b487f216dbcdc77f674e3)
+
+    refs #617413 update to hibernate 5.2.6 bytebuddy enhancer completed
 
 ## 605642 Update web.xml et al to servlet 3.0 (Resolved)
 

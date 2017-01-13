@@ -1,18 +1,16 @@
 # Roadmap
 
-[Issue Collection](issues)
-
 ## 1.2:
 
-[![58%](https://dummyimage.com/406x30/000000/FFFFFF.png&text=58%25)]()[![16%](https://dummyimage.com/112x30/606060/FFFFFF.png&text=16%25)]()[![26%](https://dummyimage.com/182x30/eeeeee/808080.png&text=26%25)]()
+[![58%](https://dummyimage.com/406x30/000000/FFFFFF.png&text=58%25)]()[![25%](https://dummyimage.com/175x30/606060/FFFFFF.png&text=25%25)]()[![17%](https://dummyimage.com/119x30/eeeeee/808080.png&text=17%25)]()
 
 58% (7 / 12) completed 
-16% (2 / 12) in progress
+25% (3 / 12) in progress
 
 * 497447 Redirecting controller hooks result in a NullPointerException when redirecting (New)
-* 617413 Update to new Enhancer Interface in Hibernate 5.2.5 (New)
 * 618085 Remove runtime definition of copy -spec (New)
 * 583410 Add CodeResource implementions to (read-only) Coma (In Progress)
+* 617413 Update to new Enhancer Interface in Hibernate 5.2.6 (in progress)
 * 617416 Add new Google App Engine support (In Progress)
 * 436702 Generic JSON Output (Resolved)
 * 550773 Fix queries for morphia (Resolved)

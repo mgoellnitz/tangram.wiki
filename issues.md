@@ -22,15 +22,18 @@ copy-spec instead of a static one.
 
 ## 617416 Add new Google App Engine support (In Progress)
 
-*1.2* - Currently assigned to: `Martin Göllnitz`
+*Backlog* - Currently assigned to: `Martin Göllnitz`
 
 ### Priority: Low
 
 ### Description
 
 When we now can move ahead to new interfaces for storage, we should again take 
-a look at it with objectify.
+a look at it with objectify. 
 
+Still we are missing the Java 8 support and the Objectify library is not meant
+for the flexible environment but for the "standard" environment with its
+obsolete API levels.
 
 ## 617413 Update to new Enhancer Interface in Hibernate 5.2.6 (in progress)
 
@@ -54,6 +57,10 @@ change found so far.
 Martin Goellnitz / Fri, 13 Jan 2017 02:51:17 [555e1f5463e8f46dc03b487f216dbcdc77f674e3](https://github.com/mgoellnitz/tangram/commit/555e1f5463e8f46dc03b487f216dbcdc77f674e3)
 
     refs #617413 update to hibernate 5.2.6 bytebuddy enhancer completed
+
+Martin Goellnitz / Sat, 14 Jan 2017 14:46:02 [27dfcdf355db8d36bdf97918711d24b4b06ef509](https://github.com/mgoellnitz/tangram/commit/27dfcdf355db8d36bdf97918711d24b4b06ef509)
+
+    refs #617413 reduce wordiness of new hibernate enhancer part
 
 ## 605642 Update web.xml et al to servlet 3.0 (Resolved)
 

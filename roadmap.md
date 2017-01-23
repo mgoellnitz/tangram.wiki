@@ -2,16 +2,15 @@
 
 ## 1.2:
 
-[![58%](https://dummyimage.com/406x30/000000/FFFFFF.png&text=58%25)]()[![25%](https://dummyimage.com/175x30/606060/FFFFFF.png&text=25%25)]()[![17%](https://dummyimage.com/119x30/eeeeee/808080.png&text=17%25)]()
+[![63%](https://dummyimage.com/441x30/000000/FFFFFF.png&text=63%25)]()[![18%](https://dummyimage.com/126x30/606060/FFFFFF.png&text=18%25)]()[![19%](https://dummyimage.com/133x30/eeeeee/808080.png&text=19%25)]()
 
-58% (7 / 12) completed 
-25% (3 / 12) in progress
+63% (7 / 11) completed 
+18% (2 / 11) in progress
 
 * 497447 Redirecting controller hooks result in a NullPointerException when redirecting (New)
 * 618085 Remove runtime definition of copy -spec (New)
 * 583410 Add CodeResource implementions to (read-only) Coma (In Progress)
 * 617413 Update to new Enhancer Interface in Hibernate 5.2.6 (in progress)
-* 617416 Add new Google App Engine support (In Progress)
 * 436702 Generic JSON Output (Resolved)
 * 550773 Fix queries for morphia (Resolved)
 * 551877 Support strange numbering scheme in CodeMirror patchlevels (Resolved)
@@ -22,10 +21,10 @@
 
 ## Backlog:
 
-[![22%](https://dummyimage.com/154x30/606060/FFFFFF.png&text=22%25)]()[![78%](https://dummyimage.com/546x30/eeeeee/808080.png&text=78%25)]()
+[![30%](https://dummyimage.com/210x30/606060/FFFFFF.png&text=30%25)]()[![70%](https://dummyimage.com/490x30/eeeeee/808080.png&text=70%25)]()
 
-0% (0 / 9) completed 
-22% (2 / 9) in progress
+0% (0 / 10) completed 
+30% (3 / 10) in progress
 
 * 400211 Https for the Editor (New)
 * 402484 Default dispatcher path ändern (New)
@@ -36,6 +35,7 @@
 * 573611 Update der artifactory gradle module (New)
 * 398524 Boot to Tangram (In Progress)
 * 409231 Datanucleus 3.1 (enhancer) cannot inherit lists of references (In Progress)
+* 617416 Add new Google App Engine support (In Progress)
 
 ## Heap:
 

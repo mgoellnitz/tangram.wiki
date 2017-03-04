@@ -9,7 +9,7 @@
 
 * 497447 Redirecting controller hooks result in a NullPointerException when redirecting (New)
 * 618085 Remove runtime definition of copy -spec (New)
-* 583410 Add CodeResource implementions to (read-only) Coma (In Progress)
+* 583410 Add CodeResource implementions to (read-only) Coma (in progress)
 * 617413 Update to new Enhancer Interface in Hibernate 5.2.6 (in progress)
 * 436702 Generic JSON Output (Resolved)
 * 550773 Fix queries for morphia (Resolved)
@@ -21,13 +21,13 @@
 
 ## Backlog:
 
-[![30%](https://dummyimage.com/210x30/606060/FFFFFF.png&text=30%25)]()[![70%](https://dummyimage.com/490x30/eeeeee/808080.png&text=70%25)]()
+[![10%](https://dummyimage.com/70x30/000000/FFFFFF.png&text=10%25)]()[![20%](https://dummyimage.com/140x30/606060/FFFFFF.png&text=20%25)]()[![70%](https://dummyimage.com/490x30/eeeeee/808080.png&text=70%25)]()
 
-0% (0 / 10) completed 
-30% (3 / 10) in progress
+10% (1 / 10) completed 
+20% (2 / 10) in progress
 
 * 400211 Https for the Editor (New)
-* 402484 Default dispatcher path ändern (New)
+* 402484 Change default dispatcher path (New)
 * 408411 Migrate to commons-lang3 (New)
 * 408412 Migrate to FreeMarker (New)
 * 433233 CDN Integration HTTP Headers for nearly everything (New)
@@ -35,7 +35,7 @@
 * 573611 Update der artifactory gradle module (New)
 * 398524 Boot to Tangram (In Progress)
 * 409231 Datanucleus 3.1 (enhancer) cannot inherit lists of references (In Progress)
-* 617416 Add new Google App Engine support (In Progress)
+* 617416 Add new Google App Engine support (resolved)
 
 ## Heap:
 

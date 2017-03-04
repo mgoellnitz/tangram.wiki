@@ -20,7 +20,7 @@ In webapp.gradle:50 gradle now complains about a runtime definition of a
 copy-spec instead of a static one.
 
 
-## 617416 Add new Google App Engine support (In Progress)
+## 617416 Add new Google App Engine support (resolved)
 
 *Backlog* - Currently assigned to: `Martin Göllnitz`
 
@@ -34,6 +34,10 @@ a look at it with objectify.
 Still we are missing the Java 8 support and the Objectify library is not meant
 for the flexible environment but for the "standard" environment with its
 obsolete API levels.
+
+Martin Goellnitz / Wed, 1 Mar 2017 19:28:47 [ce13f6f97f0b6a573babb63f502c5af8b74b474f](https://github.com/mgoellnitz/tangram/commit/ce13f6f97f0b6a573babb63f502c5af8b74b474f)
+
+    resolves #617416 objectify feels obsolete at the moment - tagged and removed
 
 ## 617413 Update to new Enhancer Interface in Hibernate 5.2.6 (in progress)
 
@@ -96,7 +100,7 @@ Like DataNucleus JDO with its ClassRepositoryEnhancer morphia can be extended
 with dynamic means to extend the set of model classes at runtime.
 
 
-## 583410 Add CodeResource implementions to (read-only) Coma (In Progress)
+## 583410 Add CodeResource implementions to (read-only) Coma (in progress)
 
 *1.2* - Currently assigned to: `Martin Göllnitz`
 
@@ -109,6 +113,18 @@ Discover CodeResource instances in CM repository.
 Make the mapping configurable/implementable.
 Add notifiers on changes.
 
+
+Martin Goellnitz / Fri, 3 Mar 2017 11:51:21 [6bae00b6f18a2433dd07254ef89d2ebd91bd823e](https://github.com/mgoellnitz/tangram/commit/6bae00b6f18a2433dd07254ef89d2ebd91bd823e)
+
+    refs #583410 - coma bean factory missed to call listeners at least once
+
+Martin Goellnitz / Fri, 3 Mar 2017 12:05:46 [dc9ce5419f85a0bb818eede9e1820fa6e54fbdab](https://github.com/mgoellnitz/tangram/commit/dc9ce5419f85a0bb818eede9e1820fa6e54fbdab)
+
+    refs #583410 - also test listener registration
+
+Martin Goellnitz / Fri, 3 Mar 2017 20:53:32 [cccac94d590f9b435ee2c82139a730ba9acb0c74](https://github.com/mgoellnitz/tangram/commit/cccac94d590f9b435ee2c82139a730ba9acb0c74)
+
+    refs #583410 - Since populators may not depend on the factory make them optionally bean factory aware
 
 ## 573611 Update der artifactory gradle module (New)
 
@@ -276,7 +292,7 @@ How about view programmed in Groovy or Java - and not only Velocity or JSP as it
 is the case right now.
 
 
-## 402484 Default dispatcher path ändern (New)
+## 402484 Change default dispatcher path (New)
 
 *Backlog*
 

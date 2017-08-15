@@ -1,14 +1,14 @@
 # Tangram Issues
 
 For tangram we right now have four areas of issues and ideas we collect: 
-The version `1.2` currently under development, the version `1.1` in maintenance, 
-the idea collection `backlog', and the `heap` of stuff we don't want to forget 
-but  don't  actively work on.
+Version `1.2` currently under development, version `1.1` in maintenance,  the 
+idea collection `backlog', and the `heap` of stuff we don't want to forget but  
+don't  actively work on.
 
 [Roadmap](roadmap)
 
 
-## 618085 Remove runtime definition of copy -spec (New)
+## 618085 Remove runtime definition of copy-spec (in progress)
 
 *1.2* - Currently assigned to: `Martin Göllnitz`
 
@@ -126,7 +126,7 @@ Martin Goellnitz / Fri, 3 Mar 2017 20:53:32 [cccac94d590f9b435ee2c82139a730ba9ac
 
     refs #583410 - Since populators may not depend on the factory make them optionally bean factory aware
 
-## 573611 Update der artifactory gradle module (New)
+## 573611 Update artifactory gradle modules (New)
 
 *Backlog*
 
@@ -134,7 +134,8 @@ Martin Goellnitz / Fri, 3 Mar 2017 20:53:32 [cccac94d590f9b435ee2c82139a730ba9ac
 
 ### Description
 
-Im Moment ist Version 4.4.0 aktuell."
+The latest version is 4.4.0 which is not plug in compatible with the old 3.x 
+stuff and breaks the build. We don't right now know any way to resolve this.
 
 
 ## 564938 Generic type safe query objects (Resolved)
@@ -379,7 +380,7 @@ point and we don't want to make beans capable of a split or doubled init process
 This might reduce or easy the custom conversion implementations we did so far.
 
 
-## 137490 Do we want to use the ckeditor taglib? (New)
+## 137490 Do we want to use the ckeditor taglib? (resolved)
 
 *Heap*
 
@@ -387,8 +388,14 @@ This might reduce or easy the custom conversion implementations we did so far.
 
 ### Description
 
+CK Editor Versions up to 3.x provided a JSP tag libary to trigger the editor
+integration.
+
 http://docs.cksource.com/CKEditor_3.x/Developers_Guide/Java/Integration
 
+Sine the tag library aproach seems to be not available for latest CKEditor 
+versions, there is no need to evaluate this any further. We stick with the
+simple aproach we took.
 
 ## 125584 Custom Warm Up Servlet for Tangram/GAE (New)
 
@@ -400,3 +407,28 @@ http://docs.cksource.com/CKEditor_3.x/Developers_Guide/Java/Integration
 
 When using the Google App Engine, startup times are a crucial factory. Perhaps 
 not only faster startup but also a custom warm up might help there.
+
+
+## 1 Create enhanced hibernate lib again
+
+*1.2*
+
+### Priority: High
+
+### Description
+
+The hibernate enhanced jar doesn't contain any class files in the latest 
+builds.
+
+
+## 2 Gradle 5 compatibility
+
+*Backlog*
+
+### Priority: Normal
+
+### Description
+
+Gradle will remove the feature to collect class files in one classes directory.
+Instead it will separate classes depending on the JVM language in use. Thus
+any generic reference to classes for the ORMs in the Tangram Plugin will fail.

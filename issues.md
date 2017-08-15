@@ -2,8 +2,8 @@
 
 For tangram we right now have four areas of issues and ideas we collect: 
 Version `1.2` currently under development, version `1.1` in maintenance,  the 
-idea collection `backlog', and the `heap` of stuff we don't want to forget but  
-don't  actively work on.
+idea collection `backlog`, and the `heap` of stuff we don't want to forget but 
+don't actively work on.
 
 [Roadmap](roadmap)
 

@@ -22,10 +22,10 @@
 
 ## Backlog:
 
-[![9%](https://dummyimage.com/63x30/000000/FFFFFF.png&text=9%25)]()[![18%](https://dummyimage.com/126x30/606060/FFFFFF.png&text=18%25)]()[![73%](https://dummyimage.com/511x30/eeeeee/808080.png&text=73%25)]()
+[![8%](https://dummyimage.com/56x30/000000/FFFFFF.png&text=8%25)]()[![25%](https://dummyimage.com/175x30/606060/FFFFFF.png&text=25%25)]()[![67%](https://dummyimage.com/469x30/eeeeee/808080.png&text=67%25)]()
 
-9% (1 / 11) completed 
-18% (2 / 11) in progress
+8% (1 / 12) completed 
+25% (3 / 12) in progress
 
 * 2 Gradle 5 compatibility
 * 400211 Https for the Editor (New)
@@ -36,6 +36,7 @@
 * 485576 Tangram JPA Eclipselink, OpenJPA can delete objects which are still being referenced (New)
 * 573611 Update artifactory gradle modules (New)
 * 398524 Boot to Tangram (In Progress)
+* 3 Add Change Listeners (in progress)
 * 409231 Datanucleus 3.1 (enhancer) cannot inherit lists of references (In Progress)
 * 617416 Add new Google App Engine support (resolved)
 

@@ -432,3 +432,20 @@ builds.
 Gradle will remove the feature to collect class files in one classes directory.
 Instead it will separate classes depending on the JVM language in use. Thus
 any generic reference to classes for the ORMs in the Tangram Plugin will fail.
+
+So far tangram is not even compilable with Gradle 4.0.
+
+## 3 Add Change Listeners (in progress)
+
+*Backlog*
+
+### Priority: Low
+
+### Description
+
+To be able to use external indexing we need to get notified of changes to avoid
+crawling of the website or database.
+
+Martin Goellnitz / Sat, 30 Dec 2017 13:20:02 [cd34fce100f5019dd25466803bb80dec27162981](https://github.com/mgoellnitz/tangram/commit/cd34fce100f5019dd25466803bb80dec27162981)
+
+    refs #3 introduce change listeners

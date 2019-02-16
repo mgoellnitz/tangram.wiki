@@ -9,9 +9,9 @@
 
 * 1 Create enhanced hibernate lib again
 * 497447 Redirecting controller hooks result in a NullPointerException when redirecting (New)
+* 4 Remove versionseye from the build (in progress)
 * 583410 Add CodeResource implementions to (read-only) Coma (in progress)
 * 617413 Update to new Enhancer Interface in Hibernate 5.2.6 (in progress)
-* 618085 Remove runtime definition of copy-spec (in progress)
 * 436702 Generic JSON Output (Resolved)
 * 550773 Fix queries for morphia (Resolved)
 * 551877 Support strange numbering scheme in CodeMirror patchlevels (Resolved)
@@ -19,6 +19,15 @@
 * 584617 Dynamic Model Extension for Morphia (Resolved)
 * 585229 Make allowedUsers dynamically extendable (Resolved)
 * 605642 Update web.xml et al to servlet 3.0 (Resolved)
+
+## backlog:
+
+[![100%](https://dummyimage.com/700x30/606060/FFFFFF.png&text=100%25)]()
+
+0% (0 / 1) completed 
+100% (1 / 1) in progress
+
+* 618085 Remove runtime definition of copy-spec (in progress)
 
 ## Backlog:
 

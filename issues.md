@@ -10,9 +10,9 @@ don't actively work on.
 
 ## 618085 Remove runtime definition of copy-spec (in progress)
 
-*1.2* - Currently assigned to: `Martin Göllnitz`
+*backlog* - Currently assigned to: `Martin Göllnitz`
 
-### Priority: Low
+### Priority: High
 
 ### Description
 
@@ -449,3 +449,18 @@ crawling of the website or database.
 Martin Goellnitz / Sat, 30 Dec 2017 13:20:02 [cd34fce100f5019dd25466803bb80dec27162981](https://github.com/mgoellnitz/tangram/commit/cd34fce100f5019dd25466803bb80dec27162981)
 
     refs #3 introduce change listeners
+
+## 4 Remove versionseye from the build (in progress)
+
+*1.2*
+
+### Priority: High
+
+### Description
+
+The versioneye service ceased to exist so the references to this service need
+to be removed from the workspace.
+
+Martin Goellnitz / Sat, 16 Feb 2019 12:21:42 [bfe9c63cf38782bfa711bb50a3ef7a7806118c50](https://github.com/mgoellnitz/tangram/commit/bfe9c63cf38782bfa711bb50a3ef7a7806118c50)
+
+    refs #4 remove versioneye references

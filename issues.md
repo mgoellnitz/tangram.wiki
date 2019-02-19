@@ -470,7 +470,7 @@ Martin Goellnitz / Sat, 16 Feb 2019 13:22:23 [79bbad9b5e2c27f17c717270733b901472
     refs #4 remove versioneye references
 
 
-## 5 Allow for One-Character class names in default link handler
+## 5 Allow for One-Character class names in default link handler (in progress)
 
 *1.2*
 
@@ -478,5 +478,39 @@ Martin Goellnitz / Sat, 16 Feb 2019 13:22:23 [79bbad9b5e2c27f17c717270733b901472
 
 ### Description
 
-Even though a rare case it was not intended for require class names with ore
-than one character in the name.
+Even though a rare case it was not intended for require class names with more
+than one character in the name. Also viewnames should start with a lowercase 
+letter since they resemble viewing methods.
+
+Martin Goellnitz / Tue, 19 Feb 2019 18:19:16 [834ea651b959092bb0accf7669b39ab13bad9a94](https://github.com/mgoellnitz/tangram/commit/834ea651b959092bb0accf7669b39ab13bad9a94)
+
+    refs #5 modify URI patterns to react on in default handler
+
+
+## 6 Allow for template to return SVG (in progress)
+
+*1.2*
+
+### Priority: Low
+
+### Description
+
+In rare cases templates need to create SVG which needs to be implemented in
+the framework.
+
+
+Martin Goellnitz / Tue, 19 Feb 2019 18:29:05 [4ee81c8fb3f4a14992e7fbc47cf91eefa017ee72](https://github.com/mgoellnitz/tangram/commit/4ee81c8fb3f4a14992e7fbc47cf91eefa017ee72)
+
+    refs #6 add svg support in three places - hopefully nothing is missing
+
+## 7 Template Resolver should allow configurable Mime-Types 
+
+*heap*
+
+### Priority: Low
+
+### Description
+
+So far the list of supported mime types in the abstract repository template 
+resolver is fixed though the view itself can support any mime type for the
+resulting output.

@@ -464,3 +464,19 @@ to be removed from the workspace.
 Martin Goellnitz / Sat, 16 Feb 2019 12:21:42 [bfe9c63cf38782bfa711bb50a3ef7a7806118c50](https://github.com/mgoellnitz/tangram/commit/bfe9c63cf38782bfa711bb50a3ef7a7806118c50)
 
     refs #4 remove versioneye references
+
+Martin Goellnitz / Sat, 16 Feb 2019 13:22:23 [79bbad9b5e2c27f17c717270733b9014720854e4](https://github.com/mgoellnitz/tangram/commit/79bbad9b5e2c27f17c717270733b9014720854e4)
+
+    refs #4 remove versioneye references
+
+
+## 5 Allow for One-Character class names in default link handler
+
+*1.2*
+
+### Priority: Low
+
+### Description
+
+Even though a rare case it was not intended for require class names with ore
+than one character in the name.

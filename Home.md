@@ -26,6 +26,7 @@ Dynamic Web Application Framework with Object Oriented Templating
 
 * [Issue and Idea Collection](issues)
 * [Current Roadmap](roadmap)
+* [State of the upcoming Release](Release)
 
 The issues have been migrated from [Redmine](https://www.redmine.org/) on
 [Hosted Redmine](www.hostedredmine.com/projects/tangram) where we maintained

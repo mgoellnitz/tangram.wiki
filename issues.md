@@ -512,6 +512,14 @@ Martin Goellnitz / Tue, 19 Feb 2019 23:13:23 [afc0eb728e42cbe954fcb2044647da6cf1
 
     refs #6 fix svg template support
 
+Martin Goellnitz / Tue, 19 Feb 2019 18:29:05 [4269b33cdf763cfd1111d0b33d6ae82004b39cf6](https://github.com/mgoellnitz/tangram/commit/4269b33cdf763cfd1111d0b33d6ae82004b39cf6)
+
+    refs #6 add svg support in three places - hopefully nothing is missing
+
+Martin Goellnitz / Tue, 19 Feb 2019 23:13:23 [03b7b263f4d43e304616d00e4d3eea6e4e02d306](https://github.com/mgoellnitz/tangram/commit/03b7b263f4d43e304616d00e4d3eea6e4e02d306)
+
+    refs #6 fix svg template support
+
 
 ## 7 Template Resolver should allow configurable Mime-Types 
 
@@ -539,3 +547,4 @@ since it is hard coded.
 
 We need to have different implementations any maybe even cuncurrently for
 different parts of the system like frontend-users and backend-users.
+

@@ -39,6 +39,7 @@ Martin Goellnitz / Wed, 1 Mar 2017 19:28:47 [ce13f6f97f0b6a573babb63f502c5af8b74
 
     resolves #617416 objectify feels obsolete at the moment - tagged and removed
 
+
 ## 617413 Update to new Enhancer Interface in Hibernate 5.2.6 (in progress)
 
 *1.2* - Currently assigned to: `Martin Göllnitz`
@@ -65,6 +66,7 @@ Martin Goellnitz / Fri, 13 Jan 2017 02:51:17 [555e1f5463e8f46dc03b487f216dbcdc77
 Martin Goellnitz / Sat, 14 Jan 2017 14:46:02 [27dfcdf355db8d36bdf97918711d24b4b06ef509](https://github.com/mgoellnitz/tangram/commit/27dfcdf355db8d36bdf97918711d24b4b06ef509)
 
     refs #617413 reduce wordiness of new hibernate enhancer part
+
 
 ## 605642 Update web.xml et al to servlet 3.0 (Resolved)
 
@@ -125,6 +127,7 @@ Martin Goellnitz / Fri, 3 Mar 2017 12:05:46 [dc9ce5419f85a0bb818eede9e1820fa6e54
 Martin Goellnitz / Fri, 3 Mar 2017 20:53:32 [cccac94d590f9b435ee2c82139a730ba9acb0c74](https://github.com/mgoellnitz/tangram/commit/cccac94d590f9b435ee2c82139a730ba9acb0c74)
 
     refs #583410 - Since populators may not depend on the factory make them optionally bean factory aware
+
 
 ## 573611 Update artifactory gradle modules (New)
 
@@ -397,6 +400,7 @@ Sine the tag library aproach seems to be not available for latest CKEditor
 versions, there is no need to evaluate this any further. We stick with the
 simple aproach we took.
 
+
 ## 125584 Custom Warm Up Servlet for Tangram/GAE (New)
 
 *Heap*
@@ -435,6 +439,7 @@ any generic reference to classes for the ORMs in the Tangram Plugin will fail.
 
 So far tangram is not even compilable with Gradle 4.0.
 
+
 ## 3 Add Change Listeners (in progress)
 
 *Backlog*
@@ -449,6 +454,7 @@ crawling of the website or database.
 Martin Goellnitz / Sat, 30 Dec 2017 13:20:02 [cd34fce100f5019dd25466803bb80dec27162981](https://github.com/mgoellnitz/tangram/commit/cd34fce100f5019dd25466803bb80dec27162981)
 
     refs #3 introduce change listeners
+
 
 ## 4 Remove versionseye from the build (in progress)
 
@@ -498,10 +504,14 @@ Martin Goellnitz / Tue, 19 Feb 2019 18:19:16 [834ea651b959092bb0accf7669b39ab13b
 In rare cases templates need to create SVG which needs to be implemented in
 the framework.
 
-
 Martin Goellnitz / Tue, 19 Feb 2019 18:29:05 [4ee81c8fb3f4a14992e7fbc47cf91eefa017ee72](https://github.com/mgoellnitz/tangram/commit/4ee81c8fb3f4a14992e7fbc47cf91eefa017ee72)
 
     refs #6 add svg support in three places - hopefully nothing is missing
+
+Martin Goellnitz / Tue, 19 Feb 2019 23:13:23 [afc0eb728e42cbe954fcb2044647da6cf1ccd1b1](https://github.com/mgoellnitz/tangram/commit/afc0eb728e42cbe954fcb2044647da6cf1ccd1b1)
+
+    refs #6 fix svg template support
+
 
 ## 7 Template Resolver should allow configurable Mime-Types 
 

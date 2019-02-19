@@ -22,21 +22,12 @@
 * 585229 Make allowedUsers dynamically extendable (Resolved)
 * 605642 Update web.xml et al to servlet 3.0 (Resolved)
 
-## backlog:
-
-[![100%](https://dummyimage.com/700x30/606060/FFFFFF.png&text=100%25)]()
-
-0% (0 / 1) completed 
-100% (1 / 1) in progress
-
-* 618085 Remove runtime definition of copy-spec (in progress)
-
 ## Backlog:
 
-[![8%](https://dummyimage.com/56x30/000000/FFFFFF.png&text=8%25)]()[![25%](https://dummyimage.com/175x30/606060/FFFFFF.png&text=25%25)]()[![67%](https://dummyimage.com/469x30/eeeeee/808080.png&text=67%25)]()
+[![7%](https://dummyimage.com/49x30/000000/FFFFFF.png&text=7%25)]()[![30%](https://dummyimage.com/210x30/606060/FFFFFF.png&text=30%25)]()[![63%](https://dummyimage.com/441x30/eeeeee/808080.png&text=63%25)]()
 
-8% (1 / 12) completed 
-25% (3 / 12) in progress
+7% (1 / 13) completed 
+30% (4 / 13) in progress
 
 * 2 Gradle 5 compatibility
 * 400211 Https for the Editor (New)
@@ -49,6 +40,7 @@
 * 398524 Boot to Tangram (In Progress)
 * 3 Add Change Listeners (in progress)
 * 409231 Datanucleus 3.1 (enhancer) cannot inherit lists of references (In Progress)
+* 618085 Remove runtime definition of copy-spec (in progress)
 * 617416 Add new Google App Engine support (resolved)
 
 ## Heap:

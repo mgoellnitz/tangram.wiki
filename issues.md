@@ -10,7 +10,7 @@ don't actively work on.
 
 ## 618085 Remove runtime definition of copy-spec (in progress)
 
-*backlog* - Currently assigned to: `Martin Göllnitz`
+*Backlog* - Currently assigned to: `Martin Göllnitz`
 
 ### Priority: High
 

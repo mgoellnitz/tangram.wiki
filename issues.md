@@ -514,3 +514,18 @@ Martin Goellnitz / Tue, 19 Feb 2019 18:29:05 [4ee81c8fb3f4a14992e7fbc47cf91eefa0
 So far the list of supported mime types in the abstract repository template 
 resolver is fixed though the view itself can support any mime type for the
 resulting output.
+
+
+## 8 Pac4j authenticator aggregation
+
+*Backlog*
+
+### Priority: High
+
+### Description
+
+Currently only the use of the SimpleAuthenticator is possible for tangram
+since it is hard coded.
+
+We need to have different implementations any maybe even cuncurrently for
+different parts of the system like frontend-users and backend-users.

@@ -4,8 +4,7 @@
 
 [![50%](https://dummyimage.com/350x30/000000/FFFFFF.png&text=50%25)]()[![35%](https://dummyimage.com/245x30/606060/FFFFFF.png&text=35%25)]()[![15%](https://dummyimage.com/105x30/eeeeee/808080.png&text=15%25)]()
 
-50% (7 / 14) completed 
-35% (5 / 14) in progress
+50% (7 / 14) completed - 35% (5 / 14) in progress
 
 * 1 Create enhanced hibernate lib again
 * 497447 Redirecting controller hooks result in a NullPointerException when redirecting (New)
@@ -24,11 +23,11 @@
 
 ## Backlog:
 
-[![7%](https://dummyimage.com/49x30/000000/FFFFFF.png&text=7%25)]()[![30%](https://dummyimage.com/210x30/606060/FFFFFF.png&text=30%25)]()[![63%](https://dummyimage.com/441x30/eeeeee/808080.png&text=63%25)]()
+[![7%](https://dummyimage.com/49x30/000000/FFFFFF.png&text=7%25)]()[![28%](https://dummyimage.com/196x30/606060/FFFFFF.png&text=28%25)]()[![65%](https://dummyimage.com/455x30/eeeeee/808080.png&text=65%25)]()
 
-7% (1 / 13) completed 
-30% (4 / 13) in progress
+7% (1 / 14) completed - 28% (4 / 14) in progress
 
+* 8 Pac4j authenticator aggregation
 * 2 Gradle 5 compatibility
 * 400211 Https for the Editor (New)
 * 402484 Change default dispatcher path (New)
@@ -47,8 +46,7 @@
 
 [![12%](https://dummyimage.com/84x30/000000/FFFFFF.png&text=12%25)]()[![88%](https://dummyimage.com/616x30/eeeeee/808080.png&text=88%25)]()
 
-12% (1 / 8) completed 
-0% (0 / 8) in progress
+12% (1 / 8) completed - 0% (0 / 8) in progress
 
 * 7 Template Resolver should allow configurable Mime-Types 
 * 125584 Custom Warm Up Servlet for Tangram/GAE (New)

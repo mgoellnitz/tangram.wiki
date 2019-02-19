@@ -505,7 +505,7 @@ Martin Goellnitz / Tue, 19 Feb 2019 18:29:05 [4ee81c8fb3f4a14992e7fbc47cf91eefa0
 
 ## 7 Template Resolver should allow configurable Mime-Types 
 
-*heap*
+*Heap*
 
 ### Priority: Low
 

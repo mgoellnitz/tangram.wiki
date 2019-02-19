@@ -2,16 +2,18 @@
 
 ## 1.2:
 
-[![58%](https://dummyimage.com/406x30/000000/FFFFFF.png&text=58%25)]()[![25%](https://dummyimage.com/175x30/606060/FFFFFF.png&text=25%25)]()[![17%](https://dummyimage.com/119x30/eeeeee/808080.png&text=17%25)]()
+[![50%](https://dummyimage.com/350x30/000000/FFFFFF.png&text=50%25)]()[![35%](https://dummyimage.com/245x30/606060/FFFFFF.png&text=35%25)]()[![15%](https://dummyimage.com/105x30/eeeeee/808080.png&text=15%25)]()
 
-58% (7 / 12) completed 
-25% (3 / 12) in progress
+50% (7 / 14) completed 
+35% (5 / 14) in progress
 
 * 1 Create enhanced hibernate lib again
 * 497447 Redirecting controller hooks result in a NullPointerException when redirecting (New)
 * 4 Remove versionseye from the build (in progress)
 * 583410 Add CodeResource implementions to (read-only) Coma (in progress)
+* 5 Allow for One-Character class names in default link handler (in progress)
 * 617413 Update to new Enhancer Interface in Hibernate 5.2.6 (in progress)
+* 6 Allow for template to return SVG (in progress)
 * 436702 Generic JSON Output (Resolved)
 * 550773 Fix queries for morphia (Resolved)
 * 551877 Support strange numbering scheme in CodeMirror patchlevels (Resolved)
@@ -51,11 +53,12 @@
 
 ## Heap:
 
-[![14%](https://dummyimage.com/98x30/000000/FFFFFF.png&text=14%25)]()[![86%](https://dummyimage.com/602x30/eeeeee/808080.png&text=86%25)]()
+[![12%](https://dummyimage.com/84x30/000000/FFFFFF.png&text=12%25)]()[![88%](https://dummyimage.com/616x30/eeeeee/808080.png&text=88%25)]()
 
-14% (1 / 7) completed 
-0% (0 / 7) in progress
+12% (1 / 8) completed 
+0% (0 / 8) in progress
 
+* 7 Template Resolver should allow configurable Mime-Types 
 * 125584 Custom Warm Up Servlet for Tangram/GAE (New)
 * 139722 Use Spring base typeconverters (New)
 * 332697 Optional injections are done too late with CDI (New)

@@ -39,7 +39,6 @@ Martin Goellnitz / Wed, 1 Mar 2017 19:28:47 [ce13f6f97f0b6a573babb63f502c5af8b74
 
     resolves #617416 objectify feels obsolete at the moment - tagged and removed
 
-
 ## 617413 Update to new Enhancer Interface in Hibernate 5.2.6 (resolved)
 
 *1.2*
@@ -67,7 +66,6 @@ Martin Goellnitz / Sat, 14 Jan 2017 14:46:02 [27dfcdf355db8d36bdf97918711d24b4b0
 
     refs #617413 reduce wordiness of new hibernate enhancer part
 
-
 ## 605642 Update web.xml et al to servlet 3.0 (Resolved)
 
 *1.2*
@@ -77,7 +75,6 @@ Martin Goellnitz / Sat, 14 Jan 2017 14:46:02 [27dfcdf355db8d36bdf97918711d24b4b0
 ### Description
 
 The web.xml still reference servlet 2.5 values and some other files may do so also.
-
 
 ## 585229 Make allowedUsers dynamically extendable (Resolved)
 
@@ -89,7 +86,6 @@ The web.xml still reference servlet 2.5 values and some other files may do so al
 
 All users from the users.properties should be added to the allowedUsers set.
 
-
 ## 584617 Dynamic Model Extension for Morphia (Resolved)
 
 *1.2*
@@ -100,7 +96,6 @@ All users from the users.properties should be added to the allowedUsers set.
 
 Like DataNucleus JDO with its ClassRepositoryEnhancer morphia can be extended 
 with dynamic means to extend the set of model classes at runtime.
-
 
 ## 583410 Add CodeResource implementions to (read-only) Coma (in progress)
 
@@ -128,10 +123,9 @@ Martin Goellnitz / Fri, 3 Mar 2017 20:53:32 [cccac94d590f9b435ee2c82139a730ba9ac
 
     refs #583410 - Since populators may not depend on the factory make them optionally bean factory aware
 
+## 573611 Update artifactory gradle modules (in progress)
 
-## 573611 Update artifactory gradle modules (New)
-
-*Backlog*
+*1.2*
 
 ### Priority: Normal
 
@@ -140,6 +134,9 @@ Martin Goellnitz / Fri, 3 Mar 2017 20:53:32 [cccac94d590f9b435ee2c82139a730ba9ac
 The latest version is 4.4.0 which is not plug in compatible with the old 3.x 
 stuff and breaks the build. We don't right now know any way to resolve this.
 
+Martin Goellnitz / Mon, 25 Feb 2019 13:37:49 [4ee3884f0eb136ca4430dd622d1443e71e88599b](https://github.com/mgoellnitz/tangram/commit/4ee3884f0eb136ca4430dd622d1443e71e88599b)
+
+    refs #573611 recent versions don't have the mentioned problem anymore
 
 ## 564938 Generic type safe query objects (Resolved)
 
@@ -153,7 +150,6 @@ Many of the supporrted storage APIs cannot rely on query-strings (anymore) to
 use the full neede selection functionality. We need to change the tangram APIs 
 with breaking changes to support typed query objects, if it is possible at all.
 
-
 ## 551877 Support strange numbering scheme in CodeMirror patchlevels (Resolved)
 
 *1.2*
@@ -166,7 +162,6 @@ CodeMirror uses e.g. 5.14 for releases and subsequently 5.14.2 for patchlevels.
 So the 5.14.0 is missing - but not in all places. In some areas the .0 has to be 
 appended, while the .2 always has to be appended.
 
-
 ## 550773 Fix queries for morphia (Resolved)
 
 *1.2*
@@ -177,7 +172,6 @@ appended, while the .2 always has to be appended.
 
 Morphia doesn't support queries of any kind so far since it is missing a query 
 language which the tangram API relies on.
-
 
 ## 497447 Redirecting controller hooks result in a NullPointerException when redirecting (New)
 
@@ -193,7 +187,6 @@ changed.
 
 Question: Is the null model an indicator for other parts of the code?
 
-
 ## 485576 Tangram JPA Eclipselink, OpenJPA can delete objects which are still being referenced (New)
 
 *Backlog*
@@ -207,7 +200,6 @@ Author: `Martin Göllnitz`
 It is unclear right now, why the underlying database layers support such deletions. 
 We rely fully on the referential integrity checks of the storage layer.
 
-
 ## 436702 Generic JSON Output (Resolved)
 
 *1.2*
@@ -218,7 +210,6 @@ We rely fully on the referential integrity checks of the storage layer.
 
 We want to support the most common JSON libraries and representations with 
 generic templatates which output JSON.
-
 
 ## 433233 CDN Integration HTTP Headers for nearly everything (New)
 
@@ -233,7 +224,6 @@ requests which actually can be cached out of the box with Tangram. HTML pages
 don't receive caching oriented HTTP headers and even CSS have problems, perhaps 
 with the interpretation of the expiry date.
 
-
 ## 426077 CDI Injection with @Named (New)
 
 *Heap*
@@ -244,7 +234,6 @@ with the interpretation of the expiry date.
 
 We'd like to have a solution for String sets, Maps, and for the pac4j AuthenticationClient 
 instances.
-
 
 ## 409231 Datanucleus (enhancer) cannot inherit lists of references (In Progress)
 
@@ -258,7 +247,6 @@ If a certain PersistenceCapable class definition inherits lists of references
 from its superclass, those lists cannot be used. (Example: RootTopic subTopics, 
 elements, and relatedContainers)
 
-
 ## 408412 Migrate to FreeMarker (New)
 
 *Backlog*
@@ -269,7 +257,6 @@ elements, and relatedContainers)
 
 We can now leave behind the old velocity engine, which doesn't seem to be under 
 active development anymore, and go ahead to FreeMarker.
-
 
 ## 408411 Migrate to commons-lang3 (New)
 
@@ -283,7 +270,6 @@ Tangram depends on lang (2) through its velocity dependency and lang3 through
 its pac4j dependency. We tend to use the latter for the future as the single 
 dependency.
 
-
 ## 403349 Programmed Views (New)
 
 *Heap*
@@ -294,7 +280,6 @@ dependency.
 
 How about view programmed in Groovy or Java - and not only Velocity or JSP as it 
 is the case right now.
-
 
 ## 402484 Change default dispatcher path (New)
 
@@ -307,10 +292,9 @@ is the case right now.
 The default value for the dispatcher path right now is /s - and none of the 
 examples changes it.
 
-We could decide to make this a required parameter so the the GenericLinkFactory 
+We could decide to make this a required parameter so that the GenericLinkFactory 
 can used it as an @Inject @Named mandatory field. In such a case it could be 
 read with any DI Container directly via injection.
-
 
 ## 402464 @LinkHandler automatically registered with MetaLinkHandler (New)
 
@@ -324,7 +308,6 @@ It would be easier to use and configure the system, if @LinkHandler instances
 were automatically injection into the or registered with the MetaLinkHandler 
 instance.
 
-
 ## 400211 Https for the Editor (New)
 
 *Backlog*
@@ -335,7 +318,6 @@ instance.
 
 It would be great if we had means to ensure HTTPS usage for the editor - and 
 probably for other areas of the Tangram based application as well.
-
 
 ## 398524 Boot to Tangram (In Progress)
 
@@ -351,7 +333,6 @@ Tangram based application packaging.
 
 We postponed this topic since the gretty plugin brought as a very nice interim 
 solution half the way.
-
 
 ## 332697 Optional injections are done too late with CDI (New)
 
@@ -371,7 +352,6 @@ method marked as @PostConstruct which is obviously too late.
 Still we don't want eager injections via @Inject for each and every injection 
 point and we don't want to make beans capable of a split or doubled init process.
 
-
 ## 139722 Use Spring base typeconverters (New)
 
 *Heap*
@@ -381,7 +361,6 @@ point and we don't want to make beans capable of a split or doubled init process
 ### Description
 
 This might reduce or easy the custom conversion implementations we did so far.
-
 
 ## 137490 Do we want to use the ckeditor taglib? (resolved)
 
@@ -400,7 +379,6 @@ Sine the tag library aproach seems to be not available for latest CKEditor
 versions, there is no need to evaluate this any further. We stick with the
 simple aproach we took.
 
-
 ## 125584 Custom Warm Up Servlet for Tangram/GAE (New)
 
 *Heap*
@@ -412,7 +390,6 @@ simple aproach we took.
 When using the Google App Engine, startup times are a crucial factory. Perhaps 
 not only faster startup but also a custom warm up might help there.
 
-
 ## 1 Create enhanced hibernate lib again (resolved)
 
 *1.2*
@@ -423,7 +400,6 @@ not only faster startup but also a custom warm up might help there.
 
 The hibernate enhanced jar doesn't contain any class files in the latest 
 builds.
-
 
 ## 2 Gradle JVM-Language specific paths (in progress)
 
@@ -439,7 +415,6 @@ any generic reference to classes for the ORMs in the Tangram Plugin will fail.
 
 So far tangram is not even compilable with Gradle 4.0.
 
-
 ## 3 Add Change Listeners (in progress)
 
 *Backlog*
@@ -454,7 +429,6 @@ crawling of the website or database.
 Martin Goellnitz / Sat, 30 Dec 2017 13:20:02 [cd34fce100f5019dd25466803bb80dec27162981](https://github.com/mgoellnitz/tangram/commit/cd34fce100f5019dd25466803bb80dec27162981)
 
     refs #3 introduce change listeners
-
 
 ## 4 Remove versionseye from the build (resolved)
 
@@ -479,7 +453,6 @@ Martin Goellnitz / Mon, 25 Feb 2019 00:08:42 [85b04102660a874990e2dcd4ec34a3cfc5
 
     refs #4 remove yet another versioneye reference
 
-
 ## 5 Allow for One-Character class names in default link handler (resolved)
 
 *1.2*
@@ -495,7 +468,6 @@ letter since they resemble viewing methods.
 Martin Goellnitz / Tue, 19 Feb 2019 18:19:16 [834ea651b959092bb0accf7669b39ab13bad9a94](https://github.com/mgoellnitz/tangram/commit/834ea651b959092bb0accf7669b39ab13bad9a94)
 
     refs #5 modify URI patterns to react on in default handler
-
 
 ## 6 Allow for template to return SVG (in progress)
 
@@ -524,7 +496,6 @@ Martin Goellnitz / Tue, 19 Feb 2019 23:13:23 [03b7b263f4d43e304616d00e4d3eea6e4e
 
     refs #6 fix svg template support
 
-
 ## 7 Template Resolver should allow configurable Mime-Types 
 
 *Heap*
@@ -536,7 +507,6 @@ Martin Goellnitz / Tue, 19 Feb 2019 23:13:23 [03b7b263f4d43e304616d00e4d3eea6e4e
 So far the list of supported mime types in the abstract repository template 
 resolver is fixed though the view itself can support any mime type for the
 resulting output.
-
 
 ## 8 Pac4j authenticator aggregation
 
@@ -552,20 +522,7 @@ since it is hard coded.
 We need to have different implementations any maybe even cuncurrently for
 different parts of the system like frontend-users and backend-users.
 
-
-## 9 EBean module reorders ID-Lists
-
-*Backlog*
-
-### Priority: Normal
-
-### Description
-
-When entering ID-Lists into content list properties in the editor module,
-with EBean these get deliveratery re-ordered.
-
-
-## 10 storing in the editor in unstable with Hibernate
+## 9 storing in the editor in unstable with Hibernate
 
 *Backlog*
 
@@ -575,3 +532,15 @@ with EBean these get deliveratery re-ordered.
 
 Sometimes it is up to the next page-reload not possible to store in the editor
 when using Hibernate.
+
+## 10 Update to Servlet API 4
+
+*Backlog*
+
+## 11 Update dinistiq
+
+*Backlog*
+
+## 12 Update to Spring 5
+
+*Backlog*

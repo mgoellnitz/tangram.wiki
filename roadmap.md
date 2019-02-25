@@ -24,23 +24,25 @@
 
 ## Backlog:
 
-[![6%](https://dummyimage.com/42x30/000000/FFFFFF.png&text=6%25)]()[![26%](https://dummyimage.com/182x30/606060/FFFFFF.png&text=26%25)]()[![68%](https://dummyimage.com/476x30/eeeeee/808080.png&text=68%25)]()
+[![5%](https://dummyimage.com/35x30/000000/FFFFFF.png&text=5%25)]()[![29%](https://dummyimage.com/203x30/606060/FFFFFF.png&text=29%25)]()[![66%](https://dummyimage.com/462x30/eeeeee/808080.png&text=66%25)]()
 
-6% completed (1/15) - 26% in progress (4/15)
+5% completed (1/17) - 29% in progress (5/17)
 
+* 10 Update to Servlet API 4
+* 12 Update to Spring 5
 * 8 Pac4j authenticator aggregation
-* 10 storing in the editor in unstable with Hibernate
-* 9 EBean module reorders ID-Lists
+* 11 Update dinistiq
+* 9 storing in the editor in unstable with Hibernate
 * 400211 Https for the Editor (New)
 * 402484 Change default dispatcher path (New)
 * 408411 Migrate to commons-lang3 (New)
 * 408412 Migrate to FreeMarker (New)
 * 433233 CDN Integration HTTP Headers for nearly everything (New)
 * 485576 Tangram JPA Eclipselink, OpenJPA can delete objects which are still being referenced (New)
-* 573611 Update artifactory gradle modules (New)
 * 398524 Boot to Tangram (In Progress)
 * 3 Add Change Listeners (in progress)
 * 409231 Datanucleus (enhancer) cannot inherit lists of references (In Progress)
+* 573611 Update artifactory gradle modules (in progress)
 * 618085 Remove runtime definition of copy-spec (in progress)
 * 617416 Add new Google App Engine support (resolved)
 

@@ -99,7 +99,7 @@ with dynamic means to extend the set of model classes at runtime.
 
 ## 583410 Add CodeResource implementions to (read-only) Coma (in progress)
 
-*1.2* - Currently assigned to: `Martin Göllnitz`
+*Backlog* - Currently assigned to: `Martin Göllnitz`
 
 ### Priority: Low
 
@@ -123,7 +123,7 @@ Martin Goellnitz / Fri, 3 Mar 2017 20:53:32 [cccac94d590f9b435ee2c82139a730ba9ac
 
     refs #583410 - Since populators may not depend on the factory make them optionally bean factory aware
 
-## 573611 Update artifactory gradle modules (in progress)
+## 573611 Update artifactory gradle modules (resolved)
 
 *1.2*
 
@@ -175,9 +175,9 @@ language which the tangram API relies on.
 
 ## 497447 Redirecting controller hooks result in a NullPointerException when redirecting (New)
 
-*1.2* - Currently assigned to: `Martin Göllnitz`
+*Heap*
 
-### Priority: High
+### Priority: Normal
 
 ### Description
 
@@ -186,6 +186,8 @@ AbstractTemplateResolver cannot handle such cases. One of the two needs to be
 changed.
 
 Question: Is the null model an indicator for other parts of the code?
+
+(This behaviour is currently not observed.)
 
 ## 485576 Tangram JPA Eclipselink, OpenJPA can delete objects which are still being referenced (New)
 
@@ -401,7 +403,7 @@ not only faster startup but also a custom warm up might help there.
 The hibernate enhanced jar doesn't contain any class files in the latest 
 builds.
 
-## 2 Gradle JVM-Language specific paths (in progress)
+## 2 Gradle JVM-Language specific paths (resolved)
 
 *1.2*
 

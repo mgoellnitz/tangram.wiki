@@ -22,7 +22,7 @@ copy-spec instead of a static one.
 
 ## 617416 Add new Google App Engine support (resolved)
 
-*Backlog* - Currently assigned to: `Martin Göllnitz`
+*Backlog*
 
 ### Priority: Low
 
@@ -40,9 +40,9 @@ Martin Goellnitz / Wed, 1 Mar 2017 19:28:47 [ce13f6f97f0b6a573babb63f502c5af8b74
     resolves #617416 objectify feels obsolete at the moment - tagged and removed
 
 
-## 617413 Update to new Enhancer Interface in Hibernate 5.2.6 (in progress)
+## 617413 Update to new Enhancer Interface in Hibernate 5.2.6 (resolved)
 
-*1.2* - Currently assigned to: `Martin Göllnitz`
+*1.2*
 
 ### Priority: High
 
@@ -92,7 +92,7 @@ All users from the users.properties should be added to the allowedUsers set.
 
 ## 584617 Dynamic Model Extension for Morphia (Resolved)
 
-*1.2* - Currently assigned to: `Martin Göllnitz`
+*1.2*
 
 ### Priority: Low
 
@@ -196,7 +196,7 @@ Question: Is the null model an indicator for other parts of the code?
 
 ## 485576 Tangram JPA Eclipselink, OpenJPA can delete objects which are still being referenced (New)
 
-*Backlog* - Currently assigned to: `Martin Göllnitz`
+*Backlog*
 
 ### Priority: Normal
 
@@ -246,7 +246,7 @@ We'd like to have a solution for String sets, Maps, and for the pac4j Authentica
 instances.
 
 
-## 409231 Datanucleus 3.1 (enhancer) cannot inherit lists of references (In Progress)
+## 409231 Datanucleus (enhancer) cannot inherit lists of references (In Progress)
 
 *Backlog*
 
@@ -374,7 +374,7 @@ point and we don't want to make beans capable of a split or doubled init process
 
 ## 139722 Use Spring base typeconverters (New)
 
-*Heap* - Currently assigned to: `Martin Göllnitz`
+*Heap*
 
 ### Priority: Low
 
@@ -413,7 +413,7 @@ When using the Google App Engine, startup times are a crucial factory. Perhaps
 not only faster startup but also a custom warm up might help there.
 
 
-## 1 Create enhanced hibernate lib again
+## 1 Create enhanced hibernate lib again (resolved)
 
 *1.2*
 
@@ -425,9 +425,9 @@ The hibernate enhanced jar doesn't contain any class files in the latest
 builds.
 
 
-## 2 Gradle 5 compatibility
+## 2 Gradle JVM-Language specific paths (in progress)
 
-*Backlog*
+*1.2*
 
 ### Priority: Normal
 
@@ -456,7 +456,7 @@ Martin Goellnitz / Sat, 30 Dec 2017 13:20:02 [cd34fce100f5019dd25466803bb80dec27
     refs #3 introduce change listeners
 
 
-## 4 Remove versionseye from the build (in progress)
+## 4 Remove versionseye from the build (resolved)
 
 *1.2*
 
@@ -475,8 +475,12 @@ Martin Goellnitz / Sat, 16 Feb 2019 13:22:23 [79bbad9b5e2c27f17c717270733b901472
 
     refs #4 remove versioneye references
 
+Martin Goellnitz / Mon, 25 Feb 2019 00:08:42 [85b04102660a874990e2dcd4ec34a3cfc51da015](https://github.com/mgoellnitz/tangram/commit/85b04102660a874990e2dcd4ec34a3cfc51da015)
 
-## 5 Allow for One-Character class names in default link handler (in progress)
+    refs #4 remove yet another versioneye reference
+
+
+## 5 Allow for One-Character class names in default link handler (resolved)
 
 *1.2*
 
@@ -548,3 +552,26 @@ since it is hard coded.
 We need to have different implementations any maybe even cuncurrently for
 different parts of the system like frontend-users and backend-users.
 
+
+## 9 EBean module reorders ID-Lists
+
+*Backlog*
+
+### Priority: Normal
+
+### Description
+
+When entering ID-Lists into content list properties in the editor module,
+with EBean these get deliveratery re-ordered.
+
+
+## 10 storing in the editor in unstable with Hibernate
+
+*Backlog*
+
+### Priority: Normal
+
+### Description
+
+Sometimes it is up to the next page-reload not possible to store in the editor
+when using Hibernate.

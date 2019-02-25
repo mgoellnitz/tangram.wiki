@@ -2,33 +2,35 @@
 
 ## 1.2:
 
-[![50%](https://dummyimage.com/350x30/000000/FFFFFF.png&text=50%25)]()[![35%](https://dummyimage.com/245x30/606060/FFFFFF.png&text=35%25)]()[![15%](https://dummyimage.com/105x30/eeeeee/808080.png&text=15%25)]()
+[![73%](https://dummyimage.com/511x30/000000/FFFFFF.png&text=73%25)]()[![20%](https://dummyimage.com/140x30/606060/FFFFFF.png&text=20%25)]()[![7%](https://dummyimage.com/49x30/eeeeee/808080.png&text=7%25)]()
 
-50% completed (7/14) - 35% in progress (5/14)
+73% completed (11/15) - 20% in progress (3/15)
 
-* 1 Create enhanced hibernate lib again
 * 497447 Redirecting controller hooks result in a NullPointerException when redirecting (New)
-* 4 Remove versionseye from the build (in progress)
+* 2 Gradle JVM-Language specific paths (in progress)
 * 583410 Add CodeResource implementions to (read-only) Coma (in progress)
-* 5 Allow for One-Character class names in default link handler (in progress)
-* 617413 Update to new Enhancer Interface in Hibernate 5.2.6 (in progress)
 * 6 Allow for template to return SVG (in progress)
+* 1 Create enhanced hibernate lib again (resolved)
 * 436702 Generic JSON Output (Resolved)
+* 4 Remove versionseye from the build (resolved)
 * 550773 Fix queries for morphia (Resolved)
 * 551877 Support strange numbering scheme in CodeMirror patchlevels (Resolved)
 * 564938 Generic type safe query objects (Resolved)
 * 584617 Dynamic Model Extension for Morphia (Resolved)
 * 585229 Make allowedUsers dynamically extendable (Resolved)
+* 5 Allow for One-Character class names in default link handler (resolved)
 * 605642 Update web.xml et al to servlet 3.0 (Resolved)
+* 617413 Update to new Enhancer Interface in Hibernate 5.2.6 (resolved)
 
 ## Backlog:
 
-[![7%](https://dummyimage.com/49x30/000000/FFFFFF.png&text=7%25)]()[![28%](https://dummyimage.com/196x30/606060/FFFFFF.png&text=28%25)]()[![65%](https://dummyimage.com/455x30/eeeeee/808080.png&text=65%25)]()
+[![6%](https://dummyimage.com/42x30/000000/FFFFFF.png&text=6%25)]()[![26%](https://dummyimage.com/182x30/606060/FFFFFF.png&text=26%25)]()[![68%](https://dummyimage.com/476x30/eeeeee/808080.png&text=68%25)]()
 
-7% completed (1/14) - 28% in progress (4/14)
+6% completed (1/15) - 26% in progress (4/15)
 
 * 8 Pac4j authenticator aggregation
-* 2 Gradle 5 compatibility
+* 10 storing in the editor in unstable with Hibernate
+* 9 EBean module reorders ID-Lists
 * 400211 Https for the Editor (New)
 * 402484 Change default dispatcher path (New)
 * 408411 Migrate to commons-lang3 (New)
@@ -38,7 +40,7 @@
 * 573611 Update artifactory gradle modules (New)
 * 398524 Boot to Tangram (In Progress)
 * 3 Add Change Listeners (in progress)
-* 409231 Datanucleus 3.1 (enhancer) cannot inherit lists of references (In Progress)
+* 409231 Datanucleus (enhancer) cannot inherit lists of references (In Progress)
 * 618085 Remove runtime definition of copy-spec (in progress)
 * 617416 Add new Google App Engine support (resolved)
 

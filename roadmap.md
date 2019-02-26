@@ -23,9 +23,9 @@
 
 ## Backlog:
 
-[![5%](https://dummyimage.com/35x30/000000/FFFFFF.png&text=5%25)]()[![29%](https://dummyimage.com/203x30/606060/FFFFFF.png&text=29%25)]()[![66%](https://dummyimage.com/462x30/eeeeee/808080.png&text=66%25)]()
+[![5%](https://dummyimage.com/35x30/000000/FFFFFF.png&text=5%25)]()[![31%](https://dummyimage.com/217x30/606060/FFFFFF.png&text=31%25)]()[![64%](https://dummyimage.com/448x30/eeeeee/808080.png&text=64%25)]()
 
-5% completed (1/17) - 29% in progress (5/17)
+5% completed (1/19) - 31% in progress (6/19)
 
 * 10 Update to Servlet API 4
 * 12 Update to Spring 5
@@ -38,12 +38,14 @@
 * 408412 Migrate to FreeMarker (New)
 * 433233 CDN Integration HTTP Headers for nearly everything (New)
 * 485576 Tangram JPA Eclipselink, OpenJPA can delete objects which are still being referenced (New)
+* 14 Provide automated content import tests (in progress)
 * 398524 Boot to Tangram (In Progress)
 * 3 Add Change Listeners (in progress)
 * 409231 Datanucleus (enhancer) cannot inherit lists of references (In Progress)
 * 583410 Add CodeResource implementions to (read-only) Coma (in progress)
 * 618085 Remove runtime definition of copy-spec (in progress)
 * 617416 Add new Google App Engine support (resolved)
+* 13 Transient fields should be respected
 
 ## Heap:
 

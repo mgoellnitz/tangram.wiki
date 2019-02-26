@@ -546,3 +546,33 @@ when using Hibernate.
 ## 12 Update to Spring 5
 
 *Backlog*
+
+## 13 Transient fields should be respected
+
+*Backlog*
+
+### Priority: High
+
+### Description
+
+Every supported ORM has its own annotations to mark transient fields in the
+bean classes. These markers are ignored by the editor and the tools leading
+to the option to edit transient fields when they have getters and setters
+and unwanted export- und import-results.
+
+## 14 Provide automated content import tests (in progress)
+
+*Backlog*
+
+### Priority: Normal
+
+### Description
+
+There still are a few areas of the framework which are not automatically tested
+and lead to release delay and manual efforts. One of them is the generic content
+export and import feature, which supports our test environments and the 
+transfer of content between ORM solutions.
+
+While other areas of the web environment are harder to mock, it should be
+possible with the existing integration- and unit-tests to add an import
+test.

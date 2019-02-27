@@ -12,8 +12,13 @@ applications needing
 - Minification of CSS and JavaScript codes to be placed in WAR artifacts
 - Support underlying of WAR files into others (similar to overlays)
 
-The good news for today is, that starting with version 1.0.5 the plugin can be 
-used from the central Gradle plugins repository with the id `tangram.tools`.
+Starting with version 1.0.5 the plugin can be used from the [central Gradle 
+plugins repository](https://plugins.gradle.org/plugin/tangram.tools). 
+The plugin id is 
+
+```
+tangram.tools
+```
 
 ## Usage
 
@@ -22,11 +27,12 @@ with a stable release version:
 
 ```java
 plugins {
-  id "tangram.tools" version "1.1.3"
+  id "tangram.tools" version "1.2.0"
 }
 ```
 
-Snapshot versions need a few more lines for the "old style" gradle plusing usage:
+Snapshot versions or multiproject layouts need a few more lines for the 
+"old style" gradle pluding usage:
 
 ```Java
 buildscript {
@@ -37,13 +43,12 @@ buildscript {
   }
   dependencies {
     // Cannot work with the version labels from the tangram plugin here
-    classpath 'tangram:gradle-plugin:1.2-SNAPSHOT'
+    classpath 'tangram:gradle-plugin:1.2.0'
   }
 }
 
 ...
 
-// Use the plugin section to integrate this if you are not in a multiproject environment
 apply plugin: 'tangram.tools'
 ```
 Parts of a build.gradle for tangram using its plugin.
@@ -72,8 +77,8 @@ implementations are
 
 These OR-Mapper API implementations require (DataNucleus and EBean) or recommend
 (the others) to apply byte-code transformations called "Enhancing" or "Weaving"
-to the class files. The compiled code is extended with some database access support
-to implement the active record pattern more or less seamless.
+to the class files. The compiled code is extended with some database access 
+support to implement the active record pattern more or less seamless.
 
 The API and implementation library in use is discovered from the names of the
 elements of the class path of the project. If one of the mentioned libraries is
@@ -84,7 +89,7 @@ step (post compile or pre jar creation).
 martin@nelson:~/proj/tangram/sites/naturinspiriert$ gradle clean build
 :clean
 :compileJava
-Performing DataNucleus JPA byte code transformation.
+*Performing DataNucleus JPA byte code transformation.*
 ENHANCED (Persistable) : org.naturinspiriert.RootGroup
 ENHANCED (Persistable) : org.naturinspiriert.Topic
 ENHANCED (Persistable) : org.naturinspiriert.AbstractGroup
@@ -114,51 +119,54 @@ Total time: 4.53 secs
 (Highlighted message to indicate use of the DataNucleus Enhancer)
 
 
-The byte-code transformations directly use the transformer of the respective library
-in use except for the OpenJPA case, where the ant task of the enhancer is integrated.
-Some of the transformers issue some logging.
+The byte-code transformations directly use the transformer of the respective 
+library in use except for the OpenJPA case, where the ant task of the enhancer 
+is integrated. Some of the transformers issue some logging.
 
 ## Switching Off
 
-Additionally it is possible to switch of the byte code transformation for JPA annotated
-classes by adding to your build file
+Additionally it is possible to switch of the byte code transformation for JPA 
+annotated classes by adding to your build file
 
 ```java
   // build.gradle:
   enhancer.enabled=false
 ```
 
-in case this might be necessary e.g. to only use the other parts of the plugin. Also
-EclipseLink, Hibernate, and OpenJPA support the use of plain Java classes without the
-byte-code transformation.
+in case this might be necessary e.g. to only use the other parts of the plugin. 
+Also EclipseLink, Hibernate, and OpenJPA support the use of plain Java classes 
+without the byte-code transformation.
 
-If you don't use the web app underlying / overlaying you can avoid the small overhead
-of this process by switching of the extraction and combination with the following
-switch:
+If you don't use the web app underlying / overlaying you can avoid the small 
+overhead of this process by switching of the extraction and combination with the 
+following switch:
 
 ```java
   // build.gradle:
   overlay.enabled=false
 ```
-*version 1.1 feature*
+*version 1.1 and onwards feature*
 
 ## JavaScript and CSS Minification
 
-When used in conjunction with the war plugin, CSS and JavaScript resources are automatically
-minified.
+When used in conjunction with the war plugin, CSS and JavaScript resources are 
+automatically minified.
 
-The plugin checks for resources with a filename extension .css for Cascading Style Sheets
-and `.js` for JavaScript. Matching resources are minified using the YUI Compressor.
+The plugin checks for resources with a filename extension .css for Cascading 
+Style Sheets and `.js` for JavaScript. Matching resources are minified using 
+the YUI Compressor.
 
-It is not possible to minify resource included from archive files but only file resources
-local to your project. So contents from archives - while being included in the resulting web
-archive - cannot be minified. (We would expect WAR files to contain minified resources like
-WAR files generated using this plugin do.)
+It is not possible to minify resource included from archive files but only file 
+resources local to your project. So contents from archives - while being 
+included in the resulting web archive - cannot be minified. (We would expect WAR 
+files to contain minified resources like WAR files generated using this plugin 
+do.)
 
 ## Web Application Underlying
 
-The plugin introduces a configuration named webapp for modules using the war plugin. Dependencies
-given for this configuration are extracted into the resulting war artifact.
+The plugin introduces a configuration named webapp for modules using the war 
+plugin. Dependencies given for this configuration are extracted into the 
+resulting war artifact.
 
 ```java
 // build.gradle:
@@ -186,22 +194,24 @@ dependencies {
 }
 ```
 
-This process is not really described well if called overlay so I call in underlying,
-since your web application's directory in fact is the overlay so the other archives
-referenced and included must be an underlying.
+This process is not really described well if called an overlay, so I call it 
+underlying, since your web application's directory in fact is the real overlay 
+and as a result, the other archives referenced and included must be the 
+underlying.
 
-If your WAR relies on the contents of another pre-packaged or incomplete WAR, the
-contents of the latter will be copied into your resulting web application while you
-can override any file in this archive from your local web application contents
-directory.
+If your WAR relies on the contents of another pre-packaged or incomplete WAR, 
+the contents of the latter will be copied into your resulting web application 
+while you can override any file in this archive from your local web application 
+contents directory.
 
 ## Version List
 
-The plugin introduces a version object which collects some version strings for a number
-of libraries. This ensures that any project using the plugin can use these libraries
-with recent versions and version changes are applied in sync. The use of this part is
-optional and you have to explicitly use the versions in your build file since this cannot
-be applied transparently.
+The plugin maintains a version object which collects some version strings for a 
+number of libraries. This ensures that any project using the plugin can use 
+these libraries with recent versions and version changes are applied in sync. 
+The use of this part is optional and you have to explicitly use the versions in 
+your build file since this cannot be applied transparently thus not replacing 
+something like the `<dependencyManagement/>` in Maven based projects.
 
 Some random examples:
 
@@ -235,5 +245,5 @@ dependencies {
 
 Of course it is still possible to call the methods performing the different tasks
 directly like described in the [0.9 plugin blog post](http://qiqiaoban.blogspot.de/2013/11/gradle-plugin-for-jpa-jdo-and-ebean.html).
-This should only be necessaryif you e.g. want to enhance files in the unit test
+This should only be necessary if you e.g. want to enhance files in the test
 section of your code, which is considered a very rare case.

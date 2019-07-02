@@ -23,9 +23,9 @@
 
 ## Backlog:
 
-[![5%](https://dummyimage.com/35x30/000000/FFFFFF.png&text=5%25)]()[![31%](https://dummyimage.com/217x30/606060/FFFFFF.png&text=31%25)]()[![64%](https://dummyimage.com/448x30/eeeeee/808080.png&text=64%25)]()
+[![5%](https://dummyimage.com/35x30/000000/FFFFFF.png&text=5%25)]()[![36%](https://dummyimage.com/252x30/606060/FFFFFF.png&text=36%25)]()[![59%](https://dummyimage.com/413x30/eeeeee/808080.png&text=59%25)]()
 
-5% completed (1/19) - 31% in progress (6/19)
+5% completed (1/19) - 36% in progress (7/19)
 
 * 10 Update to Servlet API 4
 * 12 Update to Spring 5
@@ -34,13 +34,13 @@
 * 9 storing in the editor in unstable with Hibernate
 * 400211 Https for the Editor (New)
 * 402484 Change default dispatcher path (New)
-* 408411 Migrate to commons-lang3 (New)
 * 408412 Migrate to FreeMarker (New)
 * 433233 CDN Integration HTTP Headers for nearly everything (New)
 * 485576 Tangram JPA Eclipselink, OpenJPA can delete objects which are still being referenced (New)
 * 14 Provide automated content import tests (in progress)
 * 398524 Boot to Tangram (In Progress)
 * 3 Add Change Listeners (in progress)
+* 408411 Migrate to commons-lang3 (in progress)
 * 409231 Datanucleus (enhancer) cannot inherit lists of references (In Progress)
 * 583410 Add CodeResource implementions to (read-only) Coma (in progress)
 * 618085 Remove runtime definition of copy-spec (in progress)

@@ -260,7 +260,7 @@ elements, and relatedContainers)
 We can now leave behind the old velocity engine, which doesn't seem to be under 
 active development anymore, and go ahead to FreeMarker.
 
-## 408411 Migrate to commons-lang3 (New)
+## 408411 Migrate to commons-lang3 (in progress)
 
 *Backlog*
 
@@ -271,6 +271,10 @@ active development anymore, and go ahead to FreeMarker.
 Tangram depends on lang (2) through its velocity dependency and lang3 through 
 its pac4j dependency. We tend to use the latter for the future as the single 
 dependency.
+
+Martin Goellnitz / Mon, 11 Mar 2019 21:40:47 [2ebda3afd56ae51f7e1651074967ca5934201499](https://github.com/mgoellnitz/tangram/commit/2ebda3afd56ae51f7e1651074967ca5934201499)
+
+    refs #408411 - migrate to commons-lang3
 
 ## 403349 Programmed Views (New)
 

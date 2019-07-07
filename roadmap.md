@@ -2,7 +2,7 @@
 
 ## 1.2:
 
-[![92%](https://dummyimage.com/644x30/000000/FFFFFF.png&text=92%25)]()[![7%](https://dummyimage.com/49x30/606060/FFFFFF.png&text=7%25)]()[![1%](https://dummyimage.com/7x30/eeeeee/808080.png&text=1%25)]()
+![92%](https://di.9f8.de/644x30/000000/FFFFFF.png&text=92%25)![7%](https://di.9f8.de/49x30/606060/FFFFFF.png&text=7%25)![1%](https://di.9f8.de/7x30/eeeeee/808080.png&text=1%25)
 
 92% completed (13/14) - 7% in progress (1/14)
 
@@ -23,7 +23,7 @@
 
 ## Backlog:
 
-[![5%](https://dummyimage.com/35x30/000000/FFFFFF.png&text=5%25)]()[![36%](https://dummyimage.com/252x30/606060/FFFFFF.png&text=36%25)]()[![59%](https://dummyimage.com/413x30/eeeeee/808080.png&text=59%25)]()
+![5%](https://di.9f8.de/35x30/000000/FFFFFF.png&text=5%25)![36%](https://di.9f8.de/252x30/606060/FFFFFF.png&text=36%25)![59%](https://di.9f8.de/413x30/eeeeee/808080.png&text=59%25)
 
 5% completed (1/19) - 36% in progress (7/19)
 
@@ -49,7 +49,7 @@
 
 ## Heap:
 
-[![11%](https://dummyimage.com/77x30/000000/FFFFFF.png&text=11%25)]()[![89%](https://dummyimage.com/623x30/eeeeee/808080.png&text=89%25)]()
+![11%](https://di.9f8.de/77x30/000000/FFFFFF.png&text=11%25)![89%](https://di.9f8.de/623x30/eeeeee/808080.png&text=89%25)
 
 11% completed (1/9) - 0% in progress (0/9)
 

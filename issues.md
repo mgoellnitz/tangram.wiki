@@ -170,7 +170,7 @@ is the case right now.
 
 ## 402484 Change default dispatcher path (New)
 
-*Backlog*
+*Heap*
 
 ### Priority: Low
 
@@ -197,7 +197,7 @@ instance.
 
 ## 400211 Https for the Editor (New)
 
-*Backlog*
+*Heap*
 
 ### Priority: Normal
 
@@ -208,7 +208,7 @@ probably for other areas of the Tangram based application as well.
 
 ## 398524 Boot to Tangram (In Progress)
 
-*Backlog*
+*Heap*
 
 ### Priority: Normal
 

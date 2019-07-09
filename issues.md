@@ -41,7 +41,7 @@ Martin Goellnitz / Wed, 1 Mar 2017 19:28:47 [ce13f6f97f0b6a573babb63f502c5af8b74
 
 ## 583410 Add CodeResource implementions to (read-only) Coma (in progress)
 
-*Backlog* - Currently assigned to: `Martin Göllnitz`
+*Heap* - Currently assigned to: `Martin Göllnitz`
 
 ### Priority: Low
 
@@ -96,7 +96,7 @@ We rely fully on the referential integrity checks of the storage layer.
 
 ## 433233 CDN Integration HTTP Headers for nearly everything (New)
 
-*Backlog* - Currently assigned to: `Martin Göllnitz`
+*Heap* - Currently assigned to: `Martin Göllnitz`
 
 ### Priority: Normal
 
@@ -132,7 +132,7 @@ elements, and relatedContainers)
 
 ## 408412 Migrate to FreeMarker (New)
 
-*Backlog*
+*2.0*
 
 ### Priority: Normal
 
@@ -143,7 +143,7 @@ active development anymore, and go ahead to FreeMarker.
 
 ## 408411 Migrate to commons-lang3 (in progress)
 
-*Backlog*
+*2.0*
 
 ### Priority: Low
 
@@ -239,7 +239,7 @@ method marked as @PostConstruct which is obviously too late.
 Still we don't want eager injections via @Inject for each and every injection 
 point and we don't want to make beans capable of a split or doubled init process.
 
-## 139722 Use Spring base typeconverters (New)
+## 139722 Use Spring based typeconverters (New)
 
 *Heap*
 
@@ -333,9 +333,9 @@ when using Hibernate.
 
 *Backlog*
 
-## 11 Update dinistiq
+## 11 Update dinistiq (resolved)
 
-*Backlog*
+*2.0*
 
 ## 12 Update to Spring 5
 
@@ -370,3 +370,14 @@ transfer of content between ORM solutions.
 While other areas of the web environment are harder to mock, it should be
 possible with the existing integration- and unit-tests to add an import
 test.
+
+## 15 Publish Plugin in Snapshots
+
+*Backlog*
+
+### Priority: High
+
+### Description
+
+Currently the plugin is not published alongside the other tangram modues during
+snapshot build locally and in the CIs.

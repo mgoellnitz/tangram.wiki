@@ -155,6 +155,10 @@ the default view will output a JSON syntax representation of the given object:
 * javax.json.JsonStructure
 * com.google.gson.JsonElement
 
+## New Templating Engine
+
+https://github.com/jreijn/spring-comparing-template-engines
+
 [javax.json]: https://docs.oracle.com/javaee/7/api/javax/json/package-summary.html
 [org.json]: https://github.com/stleary/JSON-java
 [gson]: https://github.com/google/gson

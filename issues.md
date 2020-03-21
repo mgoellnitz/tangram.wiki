@@ -157,6 +157,14 @@ Martin Goellnitz / Mon, 11 Mar 2019 21:40:47 [2ebda3afd56ae51f7e1651074967ca5934
 
     refs #408411 - migrate to commons-lang3
 
+Martin Goellnitz / Fri, 20 Mar 2020 18:57:49 [d3446384eac1c71344a872a1d5df658e6f44cb68](https://github.com/mgoellnitz/tangram/commit/d3446384eac1c71344a872a1d5df658e6f44cb68)
+
+    refs #408411 - also migrate to lang3 in this branch
+
+Martin Goellnitz / Fri, 20 Mar 2020 18:57:49 [b8462ae59896420fb030bf10961f3987233d9bdb](https://github.com/mgoellnitz/tangram/commit/b8462ae59896420fb030bf10961f3987233d9bdb)
+
+    refs #408411 - also migrate to lang3 in this branch
+
 ## 403349 Programmed Views (New)
 
 *Heap*

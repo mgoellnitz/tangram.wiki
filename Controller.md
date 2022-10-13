@@ -95,9 +95,9 @@ implemented components.
 
 ### LinkHandler
 
-An implementation of the ˋLinkHandlerˋ interface is the symmetrical extension of the
-ˋLinkFactoryˋ: It adds the parsing of the URL and returning of a description what to
-pass over to the view layer through an instance of the ˋTargetDescriptorˋ class.
+An implementation of the `LinkHandler` interface is the symmetrical extension of the
+`LinkFactory`: It adds the parsing of the URL and returning of a description what to
+pass over to the view layer through an instance of the `TargetDescriptor` class.
 
 LinkHandler implementations need to be registered with the LinkHandlerRegistry te be
 taken into account.
